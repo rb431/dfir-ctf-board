@@ -1,198 +1,6 @@
 {
- "fetched": "2026-11-09T14:42:10.361464+00:00",
+ "fetched": "2026-11-15T18:49:35.566461+00:00",
  "events": [
-  {
-   "organizers": [
-    {
-     "id": 439,
-     "name": "NYUSEC"
-    }
-   ],
-   "ctftime_url": "https://ctftime.org/event/3410/",
-   "ctf_id": 19,
-   "weight": 1.0,
-   "duration": {
-    "hours": 12,
-    "days": 1
-   },
-   "live_feed": "",
-   "logo": "https://ctftime.org//media/events/csawlogo_2.png",
-   "id": 3410,
-   "title": "CSAW CTF Final Round 2026",
-   "start": "2026-11-12T17:00:00+00:00",
-   "participants": 39,
-   "location": "",
-   "finish": "2026-11-14T05:00:00+00:00",
-   "description": "CSAW CTF is one of the oldest and biggest CTFs. Designed as an entry-level, jeopardy-style CTF, this competition is for students who are trying to break into the field of security, as well as for advanced students and industry professionals who want to practice their skills.",
-   "format": "Jeopardy",
-   "is_votable_now": false,
-   "prizes": "",
-   "format_id": 1,
-   "onsite": false,
-   "restrictions": "Open",
-   "url": "https://ctf.csaw.io/",
-   "public_votable": true
-  },
-  {
-   "organizers": [
-    {
-     "id": 452398,
-     "name": "Tech Visions"
-    }
-   ],
-   "ctftime_url": "https://ctftime.org/event/3486/",
-   "ctf_id": 1738,
-   "weight": 0,
-   "duration": {
-    "hours": 10,
-    "days": 0
-   },
-   "live_feed": "",
-   "logo": "https://ctftime.org//media/events/photo_2026-10-17_18-01-04.jpg",
-   "id": 3486,
-   "title": "TVX CTF 2026",
-   "start": "2026-11-13T10:00:00+00:00",
-   "participants": 31,
-   "location": "",
-   "finish": "2026-11-13T20:00:00+00:00",
-   "description": "TVX CTF is a cybersecurity Capture The Flag competition organized by Tech Visions.\r\n\r\nChallenge categories include:\r\n\r\n\u2022 DFIR (Digital Forensics & Incident Response)\r\n\u2022 Cloud Security\r\n\u2022 Malware Analysis\r\n\u2022 Reverse Engineering\r\n\u2022 Pwn (Binary Exploitation)\r\n\u2022 Web Exploitation\r\n\u2022 Cryptography\r\n\u2022 OSINT (Open-Source Intelligence)\r\n\r\nTest your skills, solve real-world-inspired cybersecurity challenges, and compete with other security enthusiasts in a hands-on environment.\r\n\r\nOrganized by Tech Visions.",
-   "format": "Jeopardy",
-   "is_votable_now": false,
-   "prizes": "TBD",
-   "format_id": 1,
-   "onsite": false,
-   "restrictions": "Casual",
-   "url": "https://ctf-techvisions.com/",
-   "public_votable": false
-  },
-  {
-   "organizers": [
-    {
-     "id": 112550,
-     "name": "Platypwnies"
-    }
-   ],
-   "ctftime_url": "https://ctftime.org/event/3082/",
-   "ctf_id": 979,
-   "weight": 37.0,
-   "duration": {
-    "hours": 18,
-    "days": 0
-   },
-   "live_feed": "",
-   "logo": "https://ctftime.org//media/events/platypwnies-512_1_1.png",
-   "id": 3082,
-   "title": "Platypwn 2026",
-   "start": "2026-11-13T17:00:00+00:00",
-   "participants": 81,
-   "location": "",
-   "finish": "2026-11-14T11:00:00+00:00",
-   "description": "The Platypwn 2026 is an online Jeopardy CTF which offers easy challenges for beginners, but also medium and difficult challenges for advanced players.\r\n\r\nSee https://platypwnies.de/events/platypwn for further details.",
-   "format": "Jeopardy",
-   "is_votable_now": false,
-   "prizes": "See https://platypwnies.de/events/platypwn",
-   "format_id": 1,
-   "onsite": false,
-   "restrictions": "Open",
-   "url": "https://platypwnies.de/events/platypwn/",
-   "public_votable": true
-  },
-  {
-   "organizers": [
-    {
-     "id": 83621,
-     "name": "w01verines"
-    }
-   ],
-   "ctftime_url": "https://ctftime.org/event/3049/",
-   "ctf_id": 766,
-   "weight": 0.0,
-   "duration": {
-    "hours": 0,
-    "days": 2
-   },
-   "live_feed": "https://ctftime.org/live/3049/",
-   "logo": "https://ctftime.org//media/events/wolverine-logo-square1_1.jpg",
-   "id": 3049,
-   "title": "WolvCTF 2026",
-   "start": "2026-11-13T23:00:00+00:00",
-   "participants": 120,
-   "location": "",
-   "finish": "2026-11-15T23:00:00+00:00",
-   "description": "This event will be postponed to Fri, 20 Nov. 2026, 18:00 EST \u2014 Sun, 22 Nov. 2026, 18:00 EST\r\n\r\nOur challenges range from beginner to hard in difficulty. Our esteemed members have worked tirelessly to bring new and stimulating CTF challenges to pose varying levels of difficulty and topic (RE, binary exploit, web exploit, cryptography, forensics, osint, misc.). \r\n\r\nThere are two divisions, Open and University of Michigan students. No team limit sizes.\r\n\r\nThank you to our sponsors!\r\nBinary Ninja: https://binary.ninja/",
-   "format": "Jeopardy",
-   "is_votable_now": false,
-   "prizes": "To be announced!",
-   "format_id": 1,
-   "onsite": false,
-   "restrictions": "Open",
-   "url": "https://wolvctf.io/",
-   "public_votable": true
-  },
-  {
-   "organizers": [
-    {
-     "id": 15154,
-     "name": "d4rkc0de"
-    }
-   ],
-   "ctftime_url": "https://ctftime.org/event/3464/",
-   "ctf_id": 115,
-   "weight": 24.23,
-   "duration": {
-    "hours": 0,
-    "days": 1
-   },
-   "live_feed": "",
-   "logo": "https://ctftime.org//media/events/images_1.jpeg",
-   "id": 3464,
-   "title": "h4ckc0n 2026",
-   "start": "2026-11-14T15:30:00+00:00",
-   "participants": 27,
-   "location": "",
-   "finish": "2026-11-15T15:30:00+00:00",
-   "description": "h4ckc0n is a 24-hour international Jeopardy-style Capture The Flag competition.\r\n\r\n(URL will be live in a few days)\r\n\r\nCategories: Reverse Engineering, Web-exploitation, Forensics, AI/ML, Web3, OSINT, PWN, Cryptography, Miscellaneous\r\n\r\nThe competition is designed to accommodate teams of varying skill levels, with a diverse challenge set covering multiple areas of cybersecurity.\r\n\r\nDuration: 24 hours\r\nFormat: Jeopardy-style CTF\r\nMode: Online\r\nTeam-based: Yes\r\n\r\nJoin the discord server: https://discord.gg/kw8J5r2ZWh\r\n\r\n",
-   "format": "Jeopardy",
-   "is_votable_now": false,
-   "prizes": "The total prize pool for h4ckc0n is \u20b910,000 INR, distributed among the top three teams: \r\n1st Place\t- \u20b95,000\r\n2nd Place - \u20b93,000\r\n3rd Place\t - \u20b92,000\r\n(only applicable for Teams with an Indian bank account)\r\n\r\nPrizes are awarded based on the final leaderboard at the end of the 24-hour competition.",
-   "format_id": 1,
-   "onsite": false,
-   "restrictions": "Open",
-   "url": "https://h4ckc0n.in/",
-   "public_votable": true
-  },
-  {
-   "organizers": [
-    {
-     "id": 448862,
-     "name": "Hackers_In_India"
-    }
-   ],
-   "ctftime_url": "https://ctftime.org/event/3467/",
-   "ctf_id": 1716,
-   "weight": 0,
-   "duration": {
-    "hours": 8,
-    "days": 0
-   },
-   "live_feed": "https://ctftime.org/live/3467/",
-   "logo": "https://ctftime.org//media/events/InIt_CTF.png",
-   "id": 3467,
-   "title": "InIt CTF",
-   "start": "2026-11-14T15:30:00+00:00",
-   "participants": 21,
-   "location": "",
-   "finish": "2026-11-14T23:30:00+00:00",
-   "description": "InIt CTF is HII's (Hackers in India) beginner-focused Capture The Flag event, free and open to participants across India and internationally. 8 hours, Jeopardy-style, solo or teams of up to 4, across Web, Crypto, Forensics, OSINT, and Misc \u2014 mostly easy/medium with a couple of harder challenges for experienced players. This edition is sponsored by .xyz, who are providing free domain codes for participants, with additional sponsors being confirmed. Register at\r\n\r\nhackersinindia.com/init-ctf.",
-   "format": "Jeopardy",
-   "is_votable_now": false,
-   "prizes": "Finalized with sponsors \u2014 includes .xyz domain codes and vouchers/prizes from additional sponsors, confirmed closer to the event. All participants receive a certificate.",
-   "format_id": 1,
-   "onsite": false,
-   "restrictions": "Casual",
-   "url": "https://hackersinindia.com/init-ctf",
-   "public_votable": false
-  },
   {
    "organizers": [
     {
@@ -212,7 +20,7 @@
    "id": 3419,
    "title": "EyesOpenCTF 7th edition",
    "start": "2026-11-20T10:00:00+00:00",
-   "participants": 22,
+   "participants": 49,
    "location": "",
    "finish": "2026-11-22T10:00:00+00:00",
    "description": "EyesOpenCTF 2026 is a FREE CTF competition organized as part of the 7th edition of EOCON.\r\n\r\nThis year, the competition goes far beyond a traditional CTF.\r\nYou are not simply joining to solve isolated challenges. You are entering The Convergence, a live 48-hour cyber adventure in which reality itself is beginning to fracture.\r\nAcross more than 40 challenges and 8 disciplines, teams will investigate corrupted systems, recover hidden Reality Fragments, unlock classified dossiers, expose compromised actors, and gradually reconstruct the truth behind a phenomenon threatening the entire world.\r\n\r\nEvery flag matters.\r\nEach solved challenge can reveal new intelligence, unlock characters and locations, alter the mission briefing, and move the story forward in real time. The competition platform becomes a living investigation that evolves with the progress of the Operators.\r\n\r\nExpect  : \r\n- web exploitation, \r\n- digital forensics, \r\n- reverse engineering, \r\n- binary exploitation, \r\n- cryptography, \r\n- OSINT, \r\n- AI security, and more\u2014woven into a single coherent mission unlike any previous EyesOpenCTF.\r\n\r\nBuilt for teams from around the world and open to different experience levels, EyesOpenCTF is both a proving ground and an immersive narrative experience where competitors can learn, compete, get noticed, and join a fast-growing international cybersecurity community.\r\n\r\nAs part of EOCON, the competition also connects participants with experts, researchers, recruiters, entrepreneurs, and emerging talent from Africa and beyond. It is a place where technical ability meets storytelling, where discoveries change the mission, and where tomorrow\u2019s collaborations, careers, and opportunities begin.\r\n\r\nForm your team. Enter the Protocol. Recover the Fragments.\r\n\r\nRegister: https://eyesopensecurity.com/ctf-briefing.html\r\n\r\nDirect Form: https://eyesopensecurity.com/?modal=ctf\r\n\r\nSPONSORS :\r\n- CyberDefenders (https://cyberdefenders.org)\r\n- JetBrains (https://jetbrains.com)\r\n- Netticket (https://netticket.net)\r\n- ExamBoot (https://examboot.net)",
@@ -244,7 +52,7 @@
    "id": 3337,
    "title": "GlacierCTF 2026",
    "start": "2026-11-20T18:00:00+00:00",
-   "participants": 76,
+   "participants": 118,
    "location": "",
    "finish": "2026-11-21T18:00:00+00:00",
    "description": "We're excited to announce GlacierCTF 2026 for its fifth edition, a 24-hour jeopardy CTF organized by LosFuzzys.\r\n\r\nJoin our discord at:\r\nhttps://discord.gg/DFYnRAME23\r\n\r\n- Hex-Rays (hex-rays.com)\r\n- ISEC @ Graz University of Technology (isec.tugraz.at)\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",
@@ -255,6 +63,38 @@
    "onsite": false,
    "restrictions": "Open",
    "url": "https://glacierctf.com/",
+   "public_votable": true
+  },
+  {
+   "organizers": [
+    {
+     "id": 83621,
+     "name": "w01verines"
+    }
+   ],
+   "ctftime_url": "https://ctftime.org/event/3049/",
+   "ctf_id": 766,
+   "weight": 0.0,
+   "duration": {
+    "hours": 0,
+    "days": 2
+   },
+   "live_feed": "https://ctftime.org/live/3049/",
+   "logo": "https://ctftime.org//media/events/wolverine-logo-square1_1.jpg",
+   "id": 3049,
+   "title": "WolvCTF 2026",
+   "start": "2026-11-20T23:00:00+00:00",
+   "participants": 186,
+   "location": "",
+   "finish": "2026-11-22T23:00:00+00:00",
+   "description": "Our challenges range from beginner to hard in difficulty. Our esteemed members have worked tirelessly to bring new and stimulating CTF challenges to pose varying levels of difficulty and topic (RE, binary exploit, web exploit, cryptography, forensics, osint, misc.). \r\n\r\nThere are two divisions, Open and University of Michigan students. No team limit sizes.\r\n\r\nThank you to our sponsors!\r\nBinary Ninja: https://binary.ninja/",
+   "format": "Jeopardy",
+   "is_votable_now": false,
+   "prizes": "To be announced!",
+   "format_id": 1,
+   "onsite": false,
+   "restrictions": "Open",
+   "url": "https://wolvctf.io/",
    "public_votable": true
   },
   {
@@ -276,13 +116,13 @@
    "id": 3425,
    "title": "Outback Overflow",
    "start": "2026-11-20T23:00:00+00:00",
-   "participants": 7,
+   "participants": 21,
    "location": "",
    "finish": "2026-11-21T23:00:00+00:00",
-   "description": "Outback Overflow is a free online jeopardy-style CTF built for high schoolers across Australia. Run by the High School Cybersecurity Community, it's designed to be a stepping stone for students getting into cyber security, whether you've never touched a terminal or you're already popping shells.\r\n\r\nOur goal is simple: grow the number of young people in cyber security and give Australian high schoolers a CTF they can call their own.\r\n\r\nSponsors: \r\nBinaryLane (binarylane.com.au)\r\nUTS:CSEC (utscyber.org)\r\nXYZ (gen.xyz)\r\n\r\n(if you would like to sponsor please reach out to outreach@hscyber.org or join our discord!)\r\n\r\nJoin our discord to talk to other players!\r\nhttps://discord.gg/xWPndqMCfA",
+   "description": "Outback Overflow is a free online jeopardy-style CTF built for high schoolers across Australia. Run by the High School Cybersecurity Community, it's designed to be a stepping stone for students getting into cyber security, whether you've never touched a terminal or you're already popping shells.\r\n\r\nOur goal is simple: grow the number of young people in cyber security and give Australian high schoolers a CTF they can call their own.\r\n\r\nGold Sponsors: \r\n* Tanto Security (https://tantosec.com)\r\n* Try Hack Me (https://tryhackme.com)\r\n\r\nSilver Sponsors\r\n* gen.xyz (https://gen.xyz)\r\n* UTS CSEC (https://utscyber.org)\r\n* Skillbit (https://skillbit.com)\r\n* Active IT prep (https://activeitprep.com)\r\n\r\nHosting Partners:\r\n* Binary Lane (https://www.binarylane.com.au)\r\n\r\nUniversity Supports:\r\n* UNSW Security Society (https://unswsecurity.com)\r\n\r\n(if you would like to sponsor please reach out to outreach@hscyber.org or join our discord!)\r\n\r\nJoin our discord to talk to other players!\r\nhttps://discord.gg/xWPndqMCfA\r\n\r\nEvent Site:\r\nhttps://oo26.hscyber.org/",
    "format": "Jeopardy",
    "is_votable_now": false,
-   "prizes": "More TBA\r\n\r\n1 year .xyz domains pp",
+   "prizes": "1st\r\n\r\n    6 month Premium Try Hack Me for every team member\r\n    12 months of free SkillBit Labs access for every team member.\r\n    Four .xyz domains, one for each team member.\r\n    4 Full CompTIA Access Passes in total (1 per team member).\r\n    AUD $240 in Tremendous gift cards ($60 per team member).\r\n\r\n2nd\r\n\r\n    3 month Premium Try Hack Me for every team member\r\n    6 months of free SkillBit Labs access for every team member.\r\n    Four .xyz domains, one for each team member.\r\n    AUD $160 in Tremendous gift cards ($40 per team member).\r\n\r\n3rd\r\n\r\n    1 month Premium Try Hack Me for every team member\r\n    3 months of free SkillBit Labs access for every team member.\r\n    Four .xyz domains, one for each team member.\r\n    AUD $100 in Tremendous gift cards ($25 per team member).\r\n\r\n4th\r\n\r\n    1 month of free SkillBit Labs access for every team member.\r\n\r\n5th\r\n\r\n    1 month of free SkillBit Labs access for every team member.\r\n\r\nEveryone\r\n\r\n    20% off full platform access, including all 25 interactive PBQs and all 5 study workbooks from Active IT Prep.",
    "format_id": 1,
    "onsite": false,
    "restrictions": "Open",
@@ -308,7 +148,7 @@
    "id": 3408,
    "title": "Seize da Flaq",
    "start": "2026-11-21T06:30:00+00:00",
-   "participants": 17,
+   "participants": 20,
    "location": "Mathura, Uttar Pradesh, India",
    "finish": "2026-11-22T02:30:00+00:00",
    "description": "Seize Da Flaq is the flagship national-level Capture The Flag (CTF) competition organized by Cyberonites Club, GLA University. The event is designed to challenge and showcase cybersecurity talent through real-world, hands-on security challenges across domains such as Web Security, Cryptography, Reverse Engineering, Binary Exploitation, Digital Forensics, OSINT, and Miscellaneous.",
@@ -340,7 +180,7 @@
    "id": 3336,
    "title": "Crate-CTF 2026",
    "start": "2026-11-21T13:00:00+00:00",
-   "participants": 33,
+   "participants": 45,
    "location": "",
    "finish": "2026-11-21T21:00:00+00:00",
    "description": "Crate-CTF is an annual Capture The Flag (CTF) competition organised by the Swedish Defence Research Agency in collaboration with the Swedish Armed Forces, designed to introduce high school and university students to the field of cybersecurity. This year we return for our seventh CTF, with challenges for all skill levels from beginners to seasoned CTF players. The challenges are categorised into web exploitation, reverse engineering, binary exploitation, cryptography, forensics, OSINT, networking and the all-encompassing \"other\".\r\n\r\nWhile the event will be conducted in Swedish, international participants are also welcome to join (using translation tools as needed). Communication with challenge authors and administrators can be conducted in English.",
@@ -372,7 +212,7 @@
    "id": 3436,
    "title": "CyberSci Regional Qualifiers 2026-27",
    "start": "2026-11-21T15:00:00+00:00",
-   "participants": 6,
+   "participants": 7,
    "location": "Onsite at 6 locations in Canada",
    "finish": "2026-11-21T22:00:00+00:00",
    "description": "CyberSci is Canada's national Cyber Security Challenge for university and college students.\r\n- Think you've got an elite team of students? Come and prove it. Our winners will go on to compete against the best in the world.\r\n- Just starting out? This is the best way to learn and rise to the top.\r\n- Annual in-person events since 2016. (Online during Covid.) Over 500 students so far.\r\n\r\nFormat:\r\n- Modified jeopardy style. Realistic IT environment.\r\n- Regional qualifiers are held in Nov-Dec each year.\r\n- National finals are the following July.\r\n- Winning teams represent Canada at international events in the Fall.\r\n\r\nFor Regionals (qualifiers):\r\nWe do hacking in the morning, interviews in the afternoon, and job offers by supper (for intern/summer/coop jobs).\r\n- Full-time job offers take a few more days.\r\n- Students register their team through their school instructor or computer club. Max 2 teams per school.\r\n\r\nFor nationals:\r\nParticipants will be the winning team from each regional/qualifier\r\n- PLUS one all-juniors (19 and under)\r\n- AND one all-women team (chosen from participants at the Regionals).\r\nTwo-day event. ",
@@ -384,6 +224,38 @@
    "restrictions": "Academic",
    "url": "https://cybersecuritychallenge.ca/",
    "public_votable": false
+  },
+  {
+   "organizers": [
+    {
+     "id": 453520,
+     "name": "RedReaper"
+    }
+   ],
+   "ctftime_url": "https://ctftime.org/event/3502/",
+   "ctf_id": 1753,
+   "weight": 0.0,
+   "duration": {
+    "hours": 8,
+    "days": 0
+   },
+   "live_feed": "",
+   "logo": "https://ctftime.org//media/events/Gemini_Generated_Image_ayukqbayukqbayuk.jpg",
+   "id": 3502,
+   "title": "RedReaper CTF",
+   "start": "2026-11-27T11:00:00+00:00",
+   "participants": 6,
+   "location": "",
+   "finish": "2026-11-27T19:00:00+00:00",
+   "description": "RedReaper CTF\r\n\r\nWelcome to RedReaper CTF, a cybersecurity Capture The Flag competition organized by RedX & Reaper \r\n\r\nEnter a dark world of cybersecurity challenges, where technical knowledge, creativity, and problem-solving skills will determine who survives the hunt.\r\n\r\nTest your skills across multiple cybersecurity domains, solve challenges, uncover hidden flags, and compete against other participants.\r\n\r\nChallenge Categories\r\n- Forensics\r\n- Crypto\r\n- Misc\r\n- Reverse Engineering\r\n- Web\r\n- AI Hacking\r\n- Pwn\r\n- OSINT\r\n- Automation\r\n\r\nEvent Information\r\n- Organizer: RedX & Reaper \r\n- Official Website: https://qualification.redx.site/\r\n- social Media: https://qualification.redx.site/socials\r\n- RedX Platform: https://redx.site\r\n\r\n\r\nSharpen your skills, trust your knowledge, and prepare for the hunt.\r\n\r\nThe Reaper is waiting.",
+   "format": "Jeopardy",
+   "is_votable_now": false,
+   "prizes": "TBD",
+   "format_id": 1,
+   "onsite": false,
+   "restrictions": "Open",
+   "url": "https://qualification.redx.site/",
+   "public_votable": true
   },
   {
    "organizers": [
@@ -404,7 +276,7 @@
    "id": 3474,
    "title": "LakeCTF Quals 26-27",
    "start": "2026-11-27T18:00:00+00:00",
-   "participants": 33,
+   "participants": 47,
    "location": "",
    "finish": "2026-11-28T18:00:00+00:00",
    "description": "Qualifications for fifth edition of LakeCTF\r\n\r\nold discord server here for discussion: https://discord.gg/8FHmzT5aGM \r\n\r\nnew discord server in your invite email",
@@ -436,7 +308,7 @@
    "id": 3485,
    "title": "L3m0n CTF 2026 (Quals)",
    "start": "2026-11-28T04:30:00+00:00",
-   "participants": 23,
+   "participants": 32,
    "location": "",
    "finish": "2026-11-28T16:30:00+00:00",
    "description": "L3m0n CTF is the annual flagship capture-the-flag competition of Amrita Vishwa Vidyapeetham, Coimbatore, hosted by TIFAC-CORE in Cyber Security. This is a team-based event: teams of 1 to 4 players. The online prelims is Jeopardy-style and run for 12 hours (10:00 to 22:00 IST, 04:30 to 16:30 UTC, on 28 November 2026). The top teams are invited to on-campus finals in Coimbatore. Challenges span web, pwn, reverse engineering, cryptography, forensics, OSINT and miscellaneous, with extra tracks in AI and LLM security, Web3 and hardware, IoT and RF. This edition is a broadcast themed on the cartoons we grew up with. Open to all, with a beginner category that teaches the basics. Registration opens soon on l3m0nctf.xyz.",
@@ -468,18 +340,50 @@
    "id": 3489,
    "title": "CyberNSK2027-Qualifier",
    "start": "2026-11-28T09:00:00+00:00",
-   "participants": 10,
+   "participants": 11,
    "location": "Russia",
    "finish": "2026-11-28T21:00:00+00:00",
-   "description": "CyberNSK 2027 is one of the largest cybersecurity competitions in Siberia, organized by Siberian Security League in collaboration with Novosibirsk State Technical University (NSTU NETI), Department of Information Security.\r\n\r\nThe online qualification round is a 12-hour Jeopardy-style CTF. Teams of up to 5 participants (school and university students) compete by solving practical security challenges and submitting flags.\r\n\r\n\u2726 Start \u2014 November 28 at 12:00 PM (MSK)\u2726\r\n\u2726 End \u2014 November 29 at 00:00 PM (MSK)\u2726\r\n\r\nThe competition uses a dynamic scoring system: the fewer teams solve a task, the more points it is worth.\r\n\r\nCategories include:\r\n\r\nWeb\r\n\r\nCrypto\r\n\r\nReverse Engineering\r\n\r\nPwn\r\n\r\nForensics\r\n\r\nAI\r\n\r\nHardware\r\n\r\nand others",
+   "description": "CyberNSK 2027 is one of the largest cybersecurity competitions in Siberia, organized by Siberian Security League in collaboration with Novosibirsk State Technical University (NSTU NETI), Department of Information Security.\r\n\r\nThe online qualification round is a 12-hour Jeopardy-style CTF. Teams of up to 5 participants (school and university students) compete by solving practical security challenges and submitting flags.\r\n\r\n\u2726 Start \u2014 November 28 at 12:00 PM (MSK)\u2726\r\n\u2726 End \u2014 November 29 at 00:00 PM (MSK)\u2726\r\n\r\nTeams that have passed the qualifying stage and reside in CIS countries or China are invited to the in-person final.\r\n\r\nThe competition uses a dynamic scoring system: the fewer teams solve a task, the more points it is worth.\r\n\r\nCategories include:\r\n\r\nWeb\r\n\r\nCrypto\r\n\r\nReverse Engineering\r\n\r\nPwn\r\n\r\nForensics\r\n\r\nAI\r\n\r\nHardware\r\n\r\nand others",
    "format": "Jeopardy",
    "is_votable_now": false,
-   "prizes": "Top teams from the qualifiers will be invited to the on-site Attack-Defense finals in April 2027 in Novosibirsk:\r\n\r\nApril 17, 2027 \u2014 School finals\r\n\r\nApril 25, 2027 \u2014 University finals\r\n\r\nCyberNSK focuses on real-world security skills, modern attack techniques, and practical defensive thinking.",
+   "prizes": "Top teams from the qualifiers will be invited to the on-site Attack-Defense finals in April 2027 in Novosibirsk:\r\n\r\nApril 17, 2027 \u2014 School finals\r\n\r\nApril 25, 2027 \u2014 University finals\r\n\r\nCyberNSK focuses on real-world security skills, modern attack techniques, and practical defensive thinking.\r\n\r\nSponsor's&Partner's:\r\nEltex.ru\r\nKaspersky\r\nRtcloud.ru\r\nT-Bank Education\r\nAstra\r\nCFT + Shift (Center of Financial Technologies)\r\nUserGate\r\n\u0411\u0430\u0441\u0442\u0438\u043e\u043d\r\nArenaData\r\n\u042d\u0448\u0435\u043b\u043e\u043d\r\n\u0410\u0419\u0422\u0418\u0411\u0410\u0421\u0422\u0418\u041e\u041d\r\nIdeco",
    "format_id": 1,
    "onsite": false,
    "restrictions": "Academic",
    "url": "https://quals.sslctf.ru/",
    "public_votable": false
+  },
+  {
+   "organizers": [
+    {
+     "id": 445464,
+     "name": "CTF7"
+    }
+   ],
+   "ctftime_url": "https://ctftime.org/event/3510/",
+   "ctf_id": 1713,
+   "weight": 0.0,
+   "duration": {
+    "hours": 0,
+    "days": 1
+   },
+   "live_feed": "",
+   "logo": "",
+   "id": 3510,
+   "title": "Black Hat India 2026 Official CTF",
+   "start": "2026-11-28T14:00:00+00:00",
+   "participants": 3,
+   "location": "",
+   "finish": "2026-11-29T14:00:00+00:00",
+   "description": "Black Hat India 2026 Official CTF is a 24-hour online Jeopardy-style CTF with 200 original challenges. The top 3 teams each win 3 Briefings passes (9 in total, each worth \u20b985,000) to attend Black Hat India 2027 in Hyderabad. Dates for Black Hat India 2027 are yet to be announced.\r\n\r\nCategories: Web3, Smart Contract Exploitation, LLM Security, AI Security, IAM, SSO, DFIR, Cloud Native Security, Mobile Security, FinTech Security, Linux Security, Active Directory, DevSecOps, Binary Exploitation, Reverse Engineering, Web Security, Cryptography, OSINT, Steganography, Miscellaneous, and a Beginner Jeopardy Track.\r\n\r\nTeam size: up to 3. Scheduled start: 28 Nov, 7:30 PM IST.\r\n\r\nPlatform sponsor and CTF host: CTF7 (https://ctf7.com) - the platform running this CTF.\r\n\r\nWebsite: https://ctf.blackhat-india.com/",
+   "format": "Jeopardy",
+   "is_votable_now": false,
+   "prizes": "9 Black Hat India 2027 Briefings passes in total, worth \u20b97,65,000 (\u20b985,000 each)\r\n1st place team: 3 Briefings passes (worth \u20b92,55,000)\r\n2nd place team: 3 Briefings passes (worth \u20b92,55,000)\r\n3rd place team: 3 Briefings passes (worth \u20b92,55,000)\r\nPasses are for Black Hat India 2027, Hyderabad.",
+   "format_id": 1,
+   "onsite": false,
+   "restrictions": "Open",
+   "url": "https://ctf.blackhat-india.com/",
+   "public_votable": true
   },
   {
    "organizers": [
@@ -516,6 +420,38 @@
   {
    "organizers": [
     {
+     "id": 364644,
+     "name": "LoveFromMimic"
+    }
+   ],
+   "ctftime_url": "https://ctftime.org/event/3509/",
+   "ctf_id": 1212,
+   "weight": 0.0,
+   "duration": {
+    "hours": 0,
+    "days": 3
+   },
+   "live_feed": "",
+   "logo": "",
+   "id": 3509,
+   "title": "2026 Qiangwang Challenge on Cyber Mimic Defense Finals",
+   "start": "2026-12-03T04:00:00+00:00",
+   "participants": 0,
+   "location": "Nanjing, China",
+   "finish": "2026-12-06T04:00:00+00:00",
+   "description": "The 2026 Qiangwang Challenge on Cyber Mimic Defense Finals is the on-site final round of the 9th Qiangwang International Elite Challenge on Cyber Mimic Defense in Nanjing, China.\r\n\r\nQualified and invited teams conduct security research on physical targets within the competition scope across six tracks. Judges evaluate the teams\u2019 technical reports under the competition rules.",
+   "format": "Hack quest",
+   "is_votable_now": false,
+   "prizes": "",
+   "format_id": 3,
+   "onsite": true,
+   "restrictions": "Open",
+   "url": "https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration",
+   "public_votable": false
+  },
+  {
+   "organizers": [
+    {
      "id": 309820,
      "name": "x3CTF"
     }
@@ -532,7 +468,7 @@
    "id": 3450,
    "title": "x3CTF 2026",
    "start": "2026-12-04T18:00:00+00:00",
-   "participants": 14,
+   "participants": 20,
    "location": "",
    "finish": "2026-12-06T18:00:00+00:00",
    "description": "x3CTF is a cute little jeopardy-style CTF with web, pwn, rev, crypto, and misc challs!\r\n\r\nx3CTF 2026 will run from Dec 4th 18:00 UTC until Dec 6th 18:00 UTC (48h). Be on the website a few minutes early for a fun surprise ^_^.",
@@ -564,7 +500,7 @@
    "id": 3480,
    "title": "bi0sCTF 2026",
    "start": "2026-12-05T05:00:00+00:00",
-   "participants": 24,
+   "participants": 33,
    "location": "",
    "finish": "2026-12-06T17:00:00+00:00",
    "description": "Team bi0s invites you to our prestigious bi0sCTF 2026, a premier hacking event designed for hackers of all generations. We are dedicated to crafting challenges that incorporate the latest vulnerabilities, responsibly pushing the boundaries of innovation to ensure a delightful and enriching experience for all participants.\r\n\r\nStay tuned for official updates by following us on https://twitter.com/teambi0s.",
@@ -596,7 +532,7 @@
    "id": 3367,
    "title": "niteCTF 2026",
    "start": "2026-12-11T12:00:00+00:00",
-   "participants": 61,
+   "participants": 70,
    "location": "",
    "finish": "2026-12-13T12:00:00+00:00",
    "description": "niteCTF, hosted by Cryptonite, is designed to help students explore new & diverse areas of cybersecurity while providing a platform for experienced players to sharpen their skills. The CTF features a wide range of challenges spanning multiple domains including Hardware Security, Cryptography, Web Exploitation, Digital Forensics, Binary Exploitation, Reverse Engineering, and more!\r\n\r\n~ hosted by <a href=\"https://cryptonitemit.in\" target=\"_blank\">Cryptonite</a>\r\n\r\nIndustry Sponsor: <a href=\"https://hex-rays.com/\">Hex-Rays</a>\r\n\r\nInfra sponsored by <a href=\"https://goo.gle/ctfsponsorship\" target=\"_blank\">goo.gle/ctfsponsorship</a>",
@@ -628,7 +564,7 @@
    "id": 3498,
    "title": "Leo's 20th Birthday Bash",
    "start": "2026-12-12T01:00:00+00:00",
-   "participants": 0,
+   "participants": 3,
    "location": "",
    "finish": "2026-12-13T01:00:00+00:00",
    "description": "Hey! You there! Do you like programming? Do you like puzzles? Do you like... money?\r\n\r\nLeo's 20th Birthday Bash is a 24-hour online team contest that's competitive-programming-ish, CTF-ish, math-olympiad-ish, and puzzle-hunt-ish, all wrapped into one.\r\n\r\nThe contest runs on DMOJ, an online judge for competitive programming, and each team shares one DMOJ account to submit from. Teams can have 1 to 10 members (6 to 8 recommended).\r\n\r\nSome problems are CTF-ish, but DMOJ itself is not part of the contest, so please do not attack, probe, or abuse it. The people at DMOJ are hosting this for free >.<\r\n\r\nThis contest has no sponsors, so all the prize money is from yours truly ;)\r\n\r\nMake sure you've read all the rules (see the contest page). In particular, interactive generative AI is not allowed, because it is stinky.\r\n\r\nSee you there!",
@@ -639,6 +575,38 @@
    "onsite": false,
    "restrictions": "Casual",
    "url": "https://dmoj.ca/contest/leo20",
+   "public_votable": false
+  },
+  {
+   "organizers": [
+    {
+     "id": 190074,
+     "name": "OteriHack"
+    }
+   ],
+   "ctftime_url": "https://ctftime.org/event/3505/",
+   "ctf_id": 1740,
+   "weight": 0,
+   "duration": {
+    "hours": 8,
+    "days": 0
+   },
+   "live_feed": "",
+   "logo": "",
+   "id": 3505,
+   "title": "OTERIA Cyber Cup #4",
+   "start": "2026-12-12T09:00:00+00:00",
+   "participants": 0,
+   "location": "France, Gennevilliers",
+   "finish": "2026-12-12T17:00:00+00:00",
+   "description": "# OTERIA Cyber \u200b\u200bCup #4\r\n\r\nRejoignez-nous le 12 d\u00e9cembre 2026 pour la quatri\u00e8me \u00e9dition de l'OTERIA Cyber \u200b\u200bCup, une comp\u00e9tition de type \u00ab Capture The Flag \u00bb (CTF) destin\u00e9e aux \u00e9tudiants, organis\u00e9e par l'OTERIA Cyber \u200b\u200bSchool \u00e0 Gennevilliers, en France.\r\n\r\nD\u00e9tails de l'\u00e9v\u00e9nement\r\n- Date : 12 d\u00e9cembre 2026\r\n- Lieu : OTERIA Cyber \u200b\u200bSchool, 1 Rue du 19 Mars 1962, 92230 Gennevilliers, France\r\n- Format : CTF de type \u00ab Jeopardy \u00bb (\u00e0 confirmer)\r\n- Dur\u00e9e : 6 heures\r\n- Participation : Gratuite\r\n- \u00c9ligibilit\u00e9 : \u00c9tudiants, du lyc\u00e9e jusqu'au niveau Master (Bac \u00e0 Bac+5)\r\n- Taille des \u00e9quipes : 4 \u00e9tudiants par \u00e9quipe\r\n- D\u00e9fis : 5 cat\u00e9gories d'\u00e9preuves et 25 \u00ab flags \u00bb (drapeaux) \u00e0 trouver\r\n\r\nLa comp\u00e9tition est ouverte aussi bien aux d\u00e9butants qu'aux joueurs exp\u00e9riment\u00e9s ; les d\u00e9fis sont con\u00e7us pour s'adapter \u00e0 diff\u00e9rents niveaux de comp\u00e9tence.\r\n\r\nR\u00e9compenses\r\n- 1re place : 500 \u20ac et des goodies\r\n- 2e place : 300 \u20ac et des goodies\r\n- 3e place : 150 \u20ac et des goodies\r\n\r\nLes membres des 10 meilleures \u00e9quipes pourront \u00e9galement b\u00e9n\u00e9ficier d'un acc\u00e8s direct \u00e0 un entretien d'admission chez OTERIA, sans avoir \u00e0 passer le test technique (sous r\u00e9serve des r\u00e8gles officielles de la comp\u00e9tition).\r\n\r\nInscription : https://www.oteria-cyber-cup.fr/inscription\r\n\r\nSite officiel : https://www.oteria-cyber-cup.fr/\r\n\r\nOrganis\u00e9 par l'OTERIA Cyber \u200b\u200bSchool.",
+   "format": "Jeopardy",
+   "is_votable_now": false,
+   "prizes": "1st place: 500\u20ac + goodies\r\n\r\n2nd place: 300\u20ac + goodies\r\n\r\n3rd place: 150\u20ac + goodies\r\n\r\nTop 10 teams: Direct admission interview eligibility at OTERIA, without a technical test.",
+   "format_id": 1,
+   "onsite": true,
+   "restrictions": "Academic",
+   "url": "https://www.oteria-cyber-cup.fr/",
    "public_votable": false
   },
   {
@@ -660,7 +628,7 @@
    "id": 3475,
    "title": "BSides Algiers 2026",
    "start": "2026-12-17T19:00:00+00:00",
-   "participants": 9,
+   "participants": 10,
    "location": "",
    "finish": "2026-12-19T07:00:00+00:00",
    "description": "BSides Algiers 2026 CTF, a jeopardy-style CTF featuring intermediate to extreme challenges on reverse-engineering, binary exploitation, cryptography, web security and more.\r\n\r\nOrganized by Shellmates Club.\r\n\r\nInfra sponsored by https://goo.gle/ctfsponsorship\r\n\r\nNote: The CTF will be both onsite and online, but only Algerian teams can play onsite.",
@@ -692,7 +660,7 @@
    "id": 3472,
    "title": "BackdoorCTF 2026",
    "start": "2026-12-19T12:00:00+00:00",
-   "participants": 21,
+   "participants": 33,
    "location": "",
    "finish": "2026-12-20T12:00:00+00:00",
    "description": "BackdoorCTF is the flagship event of InfoSecIITR.\r\n\r\nCategories will include Pwn, Rev, Web, Crypto, Forensics, Misc\r\n\r\nDiscord invite for the competition is https://discord.gg/chHtsSTQ2\r\n\r\nSupported by our Sponsors:\r\n\r\nInfrastructure Sponsored by: \r\n- Google Cloud (https://goo.gle/ctfsponsorship)\r\n\r\nOther Sponsors for BackdoorCTF 2026 will be announced soon.\r\n\r\nHappy Hacking!",
@@ -740,6 +708,38 @@
   {
    "organizers": [
     {
+     "id": 427687,
+     "name": "OxV01D"
+    }
+   ],
+   "ctftime_url": "https://ctftime.org/event/3511/",
+   "ctf_id": 1766,
+   "weight": 0.0,
+   "duration": {
+    "hours": 0,
+    "days": 2
+   },
+   "live_feed": "",
+   "logo": "https://ctftime.org//media/events/Neon_CTF_Qualifiers__The_Final_Exploit.png",
+   "id": 3511,
+   "title": "THE FINAL EXPLOIT CTF 2026\u2014QUALIFIERS",
+   "start": "2026-12-29T12:00:00+00:00",
+   "participants": 2,
+   "location": "",
+   "finish": "2026-12-31T12:00:00+00:00",
+   "description": "THE FINAL EXPLOIT CTF 2026 \u2014 QUALIFIERS\r\n\r\nONE LAST FLAG. ONE FINAL EXPLOIT.\r\n\r\nThe year is coming to an end, but there's one last challenge waiting.\r\n\r\nOrganized by 0xV01D, THE FINAL EXPLOIT CTF 2026 is a 48-hour international online Jeopardy-style competition, open to CTF teams worldwide.\r\n\r\nCompete against teams from around the world, solve challenging cybersecurity problems, demonstrate your real-world skills, and earn your place in THE FINAL EXPLOIT CTF 2026 \u2014 GRAND FINAL.\r\n\r\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\r\n\r\nEVENT DETAILS\r\n\r\nDates: December 29\u201331, 2026\r\nStart: December 29 at 12:00 UTC\r\nEnd: December 31 at 12:00 UTC\r\nDuration: 48 hours\r\nFormat: Online | Jeopardy-style\r\nParticipation: Team-based | Worldwide\r\nOrganizer: 0xV01D\r\nPrizes: To be announced\r\n\r\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\r\n\r\nCHALLENGE CATEGORIES\r\n\r\n\u2022 Web Exploitation\r\n\u2022 Binary Exploitation (Pwn)\r\n\u2022 Reverse Engineering\r\n\u2022 Cryptography\r\n\u2022 OSINT\r\n\u2022 Digital Forensics & Incident Response (DFIR)\r\n\u2022 Malware Analysis\r\n\u2022 Mobile Security\r\n\u2022 AI Security\r\n\u2022 Blockchain Security\r\n\u2022 Miscellaneous\r\n\r\nBEYOND TRADITIONAL CTF CHALLENGES\r\n\r\nThis competition goes beyond conventional CTF puzzles.\r\n\r\nParticipants will face realistic, industry-inspired cybersecurity scenarios designed to test practical skills used by security professionals in real-world environments.\r\n\r\nExpect hands-on challenges involving:\r\n\r\n\u2022 Security Operations Center (SOC) investigations and threat detection\r\n\u2022 Real-world penetration testing methodologies and exploitation scenarios\r\n\u2022 Digital forensics and incident response investigations\r\n\u2022 Analysis of authentic or realistically simulated security logs, network traffic, and system artifacts\r\n\u2022 Threat hunting, attack reconstruction, and incident analysis\r\n\u2022 Practical security challenges inspired by real operational environments\r\n\r\nThese challenges are designed to bridge the gap between CTF competitions and the cybersecurity industry, encouraging participants to develop job-relevant skills in offensive and defensive security.\r\n\r\nNOT JUST FLAGS. REAL SKILLS. REAL-WORLD SECURITY.\r\n\r\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\r\n\r\nTHE ROAD TO THE GRAND FINAL\r\n\r\n50 TEAMS. ONE GRAND FINAL. ONE CHAMPION.\r\n\r\nThe top 50 eligible teams will qualify for THE FINAL EXPLOIT CTF 2026 \u2014 GRAND FINAL through four main divisions.\r\n\r\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\r\n\r\n01 | INTERNATIONAL DIVISION \u2014 20 SLOTS\r\n\r\nThe International Division is divided into two categories:\r\n\r\nA. INTERNATIONAL OPEN \u2014 16 SLOTS\r\n\r\nThe 16 highest-scoring eligible international teams will qualify.\r\n\r\nThis category is open to male, mixed-gender\r\n\r\nB. INTERNATIONAL WOMEN \u2014 4 SLOTS\r\n\r\nThe 4 highest-scoring eligible international all-women teams will qualify.\r\n\r\nTeams must consist entirely of female participants.\r\n\r\nQualification is based on the official competition scoreboard and final scores.\r\n\r\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\r\n\r\n02 | JORDANIAN UNIVERSITY DIVISION \u2014 10 SLOTS\r\n\r\nThe 10 highest-scoring eligible teams representing universities in Jordan will qualify.\r\n\r\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\r\n\r\n03 | JORDANIAN SCHOOL DIVISION \u2014 10 SLOTS\r\n\r\nThe 10 highest-scoring eligible teams representing schools in Jordan will qualify.\r\n\r\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\r\n\r\n04 | JORDANIAN WOMEN'S DIVISION \u2014 10 SLOTS\r\n\r\nThe 10 highest-scoring eligible all-women teams from Jordan will qualify.\r\n\r\nREQUIREMENTS:\r\n\r\n\u2022 Every team member must be female.\r\n\u2022 Teams must represent Jordan.\r\n\u2022 Teams may include students from different schools and universities.\r\n\u2022 Mixed educational backgrounds are fully permitted, including teams combining school and university students.\r\n\u2022 Qualification is based on the final competition scores.\r\n\r\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\r\n\r\nQUALIFICATION RULES\r\n\r\n\u2022 The qualifiers are open to teams worldwide.\r\n\u2022 A total of 50 teams will advance to the Grand Final.\r\n\u2022 All rankings are determined by the official competition scoreboard.\r\n\u2022 Each team may claim only one Grand Final qualification slot.\r\n\u2022 If a team qualifies in multiple divisions, its qualification slot will be assigned according to the official eligibility rules, and the next highest-scoring eligible team will advance.\r\n\u2022 Full eligibility requirements, team verification procedures, and Grand Final rules will be published on the official event website.\r\n\r\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\r\n\r\nOFFICIAL INFORMATION\r\n\r\nWebsite: https://0xv01d-ctf.xyz/\r\n\r\nFurther details regarding the Grand Final, team eligibility, competition rules, and prizes will be announced on our official website.\r\n\r\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\r\n\r\n50 TEAMS.\r\n4 MAIN DIVISIONS.\r\nONE GRAND FINAL.\r\nONE CHAMPION.\r\n\r\nONE LAST FLAG. ONE FINAL EXPLOIT.\r\n\r\nSee you on the scoreboard.\r\n\r\n\u2014 0xV01D Team",
+   "format": "Jeopardy",
+   "is_votable_now": false,
+   "prizes": "To be announced",
+   "format_id": 1,
+   "onsite": false,
+   "restrictions": "Open",
+   "url": "https://0xv01d-ctf.xyz/",
+   "public_votable": true
+  },
+  {
+   "organizers": [
+    {
      "id": 373034,
      "name": "GaianSpace"
     }
@@ -756,7 +756,7 @@
    "id": 3492,
    "title": "GaianSpace Perihelion CTF 2027",
    "start": "2027-01-02T18:00:00+00:00",
-   "participants": 0,
+   "participants": 1,
    "location": "",
    "finish": "2027-01-03T18:00:00+00:00",
    "description": "GaianSpace CTF, hosted by GaianSpace!\r\nChallenges to secure ground and space systems through Web, Pwn, Forensics, Reverse, Network, Crypto and more.\r\nVaried difficulties ensure fun for all skill levels. Hack the cosmos with us!\r\n\r\nLocation: Online\r\nEvent format: Jeopardy\r\n\r\nEvent start datetime: 2027.01.02 6:00pm (UTC)\r\nEvent finish datetime: 2027.01.03 6:00pm (UTC)\r\nDuration: 24 hours\r\n\r\nPrizes: 1st Place, 2nd Place, 3rd Place, Write-up Prizes",
@@ -767,6 +767,70 @@
    "onsite": false,
    "restrictions": "Open",
    "url": "https://gaian.space/ctf",
+   "public_votable": true
+  },
+  {
+   "organizers": [
+    {
+     "id": 139261,
+     "name": "UofTCTF"
+    }
+   ],
+   "ctftime_url": "https://ctftime.org/event/3508/",
+   "ctf_id": 1052,
+   "weight": 50.0,
+   "duration": {
+    "hours": 0,
+    "days": 2
+   },
+   "live_feed": "",
+   "logo": "https://ctftime.org//media/events/7b576d2f44aeac3b063383d70b37d407.jpg",
+   "id": 3508,
+   "title": "UofTCTF 2027",
+   "start": "2027-01-09T00:00:00+00:00",
+   "participants": 0,
+   "location": "",
+   "finish": "2027-01-11T00:00:00+00:00",
+   "description": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year\u2019s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc.\r\n\r\nJoin the event discord server: https://discord.gg/4mQP8Tk3JE",
+   "format": "Jeopardy",
+   "is_votable_now": false,
+   "prizes": "To be announced.",
+   "format_id": 1,
+   "onsite": false,
+   "restrictions": "Open",
+   "url": "https://ctf.uoftctf.org/",
+   "public_votable": true
+  },
+  {
+   "organizers": [
+    {
+     "id": 173925,
+     "name": "Highlander Hackers"
+    }
+   ],
+   "ctftime_url": "https://ctftime.org/event/3458/",
+   "ctf_id": 724,
+   "weight": 47.14,
+   "duration": {
+    "hours": 23,
+    "days": 0
+   },
+   "live_feed": "",
+   "logo": "https://ctftime.org//media/events/mono-side-jerseyctf.png",
+   "id": 3458,
+   "title": "JerseyCTF VII",
+   "start": "2027-03-13T17:00:00+00:00",
+   "participants": 0,
+   "location": "",
+   "finish": "2027-03-14T16:00:00+00:00",
+   "description": "Locations:\r\n- Online if unable to attend in-person\r\n- In-Person @ NJIT Campus Center Ballroom, Newark, New Jersey\r\n\r\nJerseyCTF is a beginner-friendly Capture the Flag competition that aims to inspire interest in cybersecurity. This competition is hosted by the NJIT Information & Cybersecurity Club, the NJIT Chapter of ACM, and the NJIT SCI program.\r\n\r\nIt is geared towards students, beginners, and professionals alike. JerseyCTF provides participants with jeopardy-style questions in categories including cryptography, forensics, binary exploitation/reversing, open-source intelligence, and web exploitation.\r\n\r\nThis CTF is held hybrid - with attendance virtually or in-person on NJIT's campus in Newark, New Jersey, USA.",
+   "format": "Jeopardy",
+   "is_votable_now": false,
+   "prizes": "",
+   "format_id": 1,
+   "onsite": false,
+   "restrictions": "Open",
+   "url": "https://ctf.jerseyctf.com/",
    "public_votable": true
   }
  ]

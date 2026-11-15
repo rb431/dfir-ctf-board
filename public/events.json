@@ -1,109 +1,5 @@
 [
  {
-  "title": "KDFS Challenge 2026 (digital forensics CTF)",
-  "organizer": "Korea Digital Forensic Society",
-  "start": "2026-11-09T00:00:00+00:00",
-  "end": "2026-11-09T23:59:00+00:00",
-  "status": "dated",
-  "where": "Seoul, KR (onsite at KDFS Winter Conference)",
-  "cost": "Conference registrants only; sign-ups closed Nov 4",
-  "tags": [
-   "DFIR",
-   "Disk"
-  ],
-  "url": "https://www.k-dfs.co.kr/notice/?bmode=view&idx=175126219",
-  "source_link": "https://www.k-dfs.co.kr/notice/?bmode=view&idx=175126219",
-  "level": "dfir",
-  "source": "Verified"
- },
- {
-  "title": "TVX CTF 2026",
-  "organizer": "Tech Visions",
-  "start": "2026-11-13T10:00:00+00:00",
-  "end": "2026-11-13T20:00:00+00:00",
-  "status": "dated",
-  "level": "dfir",
-  "tags": [
-   "DFIR focus",
-   "Jeopardy"
-  ],
-  "where": "Online",
-  "cost": "Restrictions: Casual",
-  "url": "https://ctf-techvisions.com/",
-  "ctftime": "https://ctftime.org/event/3486/",
-  "weight": 0,
-  "source": "CTFtime",
-  "matched": [
-   "dfir",
-   "incident response",
-   "malware analysis",
-   "forensic"
-  ]
- },
- {
-  "title": "WolvCTF 2026",
-  "organizer": "w01verines",
-  "start": "2026-11-13T23:00:00+00:00",
-  "end": "2026-11-15T23:00:00+00:00",
-  "status": "dated",
-  "level": "forensics",
-  "tags": [
-   "Forensics category",
-   "Jeopardy"
-  ],
-  "where": "Online",
-  "cost": "Restrictions: Open",
-  "url": "https://wolvctf.io/",
-  "ctftime": "https://ctftime.org/event/3049/",
-  "weight": 0.0,
-  "source": "CTFtime",
-  "matched": [
-   "forensic"
-  ]
- },
- {
-  "title": "h4ckc0n 2026",
-  "organizer": "d4rkc0de",
-  "start": "2026-11-14T15:30:00+00:00",
-  "end": "2026-11-15T15:30:00+00:00",
-  "status": "dated",
-  "level": "forensics",
-  "tags": [
-   "Forensics category",
-   "Jeopardy"
-  ],
-  "where": "Online",
-  "cost": "Restrictions: Open",
-  "url": "https://h4ckc0n.in/",
-  "ctftime": "https://ctftime.org/event/3464/",
-  "weight": 24.23,
-  "source": "CTFtime",
-  "matched": [
-   "forensic"
-  ]
- },
- {
-  "title": "InIt CTF",
-  "organizer": "Hackers_In_India",
-  "start": "2026-11-14T15:30:00+00:00",
-  "end": "2026-11-14T23:30:00+00:00",
-  "status": "dated",
-  "level": "forensics",
-  "tags": [
-   "Forensics category",
-   "Jeopardy"
-  ],
-  "where": "Online",
-  "cost": "Restrictions: Casual",
-  "url": "https://hackersinindia.com/init-ctf",
-  "ctftime": "https://ctftime.org/event/3467/",
-  "weight": 0,
-  "source": "CTFtime",
-  "matched": [
-   "forensic"
-  ]
- },
- {
   "title": "SANS DFIR NetWars \u2014 Paris",
   "organizer": "SANS Institute",
   "start": "2026-11-19T00:00:00+00:00",
@@ -136,6 +32,27 @@
   "cost": "Restrictions: Open",
   "url": "https://eyesopensecurity.com/ctf-briefing.html",
   "ctftime": "https://ctftime.org/event/3419/",
+  "weight": 0.0,
+  "source": "CTFtime",
+  "matched": [
+   "forensic"
+  ]
+ },
+ {
+  "title": "WolvCTF 2026",
+  "organizer": "w01verines",
+  "start": "2026-11-20T23:00:00+00:00",
+  "end": "2026-11-22T23:00:00+00:00",
+  "status": "dated",
+  "level": "forensics",
+  "tags": [
+   "Forensics category",
+   "Jeopardy"
+  ],
+  "where": "Online",
+  "cost": "Restrictions: Open",
+  "url": "https://wolvctf.io/",
+  "ctftime": "https://ctftime.org/event/3049/",
   "weight": 0.0,
   "source": "CTFtime",
   "matched": [
@@ -186,6 +103,27 @@
   ]
  },
  {
+  "title": "RedReaper CTF",
+  "organizer": "RedReaper",
+  "start": "2026-11-27T11:00:00+00:00",
+  "end": "2026-11-27T19:00:00+00:00",
+  "status": "dated",
+  "level": "forensics",
+  "tags": [
+   "Forensics category",
+   "Jeopardy"
+  ],
+  "where": "Online",
+  "cost": "Restrictions: Open",
+  "url": "https://qualification.redx.site/",
+  "ctftime": "https://ctftime.org/event/3502/",
+  "weight": 0.0,
+  "source": "CTFtime",
+  "matched": [
+   "forensic"
+  ]
+ },
+ {
   "title": "L3m0n CTF 2026 (Quals)",
   "organizer": "L3m0n CTF",
   "start": "2026-11-28T04:30:00+00:00",
@@ -225,6 +163,28 @@
   "source": "CTFtime",
   "matched": [
    "forensic"
+  ]
+ },
+ {
+  "title": "Black Hat India 2026 Official CTF",
+  "organizer": "CTF7",
+  "start": "2026-11-28T14:00:00+00:00",
+  "end": "2026-11-29T14:00:00+00:00",
+  "status": "dated",
+  "level": "dfir",
+  "tags": [
+   "DFIR focus",
+   "Jeopardy"
+  ],
+  "where": "Online",
+  "cost": "Restrictions: Open",
+  "url": "https://ctf.blackhat-india.com/",
+  "ctftime": "https://ctftime.org/event/3510/",
+  "weight": 0.0,
+  "source": "CTFtime",
+  "matched": [
+   "dfir",
+   "steganography"
   ]
  },
  {
@@ -310,6 +270,31 @@
   ]
  },
  {
+  "title": "THE FINAL EXPLOIT CTF 2026\u2014QUALIFIERS",
+  "organizer": "OxV01D",
+  "start": "2026-12-29T12:00:00+00:00",
+  "end": "2026-12-31T12:00:00+00:00",
+  "status": "dated",
+  "level": "dfir",
+  "tags": [
+   "DFIR focus",
+   "Jeopardy"
+  ],
+  "where": "Online",
+  "cost": "Restrictions: Open",
+  "url": "https://0xv01d-ctf.xyz/",
+  "ctftime": "https://ctftime.org/event/3511/",
+  "weight": 0.0,
+  "source": "CTFtime",
+  "matched": [
+   "dfir",
+   "incident response",
+   "malware analysis",
+   "threat hunt",
+   "forensic"
+  ]
+ },
+ {
   "title": "GaianSpace Perihelion CTF 2027",
   "organizer": "GaianSpace",
   "start": "2027-01-02T18:00:00+00:00",
@@ -325,6 +310,27 @@
   "url": "https://gaian.space/ctf",
   "ctftime": "https://ctftime.org/event/3492/",
   "weight": 25.0,
+  "source": "CTFtime",
+  "matched": [
+   "forensic"
+  ]
+ },
+ {
+  "title": "UofTCTF 2027",
+  "organizer": "UofTCTF",
+  "start": "2027-01-09T00:00:00+00:00",
+  "end": "2027-01-11T00:00:00+00:00",
+  "status": "dated",
+  "level": "forensics",
+  "tags": [
+   "Forensics category",
+   "Jeopardy"
+  ],
+  "where": "Online",
+  "cost": "Restrictions: Open",
+  "url": "https://ctf.uoftctf.org/",
+  "ctftime": "https://ctftime.org/event/3508/",
+  "weight": 50.0,
   "source": "CTFtime",
   "matched": [
    "forensic"
@@ -348,6 +354,27 @@
   "source_link": "https://www.guardians.sk/guardians-2027/",
   "level": "dfir",
   "source": "Verified"
+ },
+ {
+  "title": "JerseyCTF VII",
+  "organizer": "Highlander Hackers",
+  "start": "2027-03-13T17:00:00+00:00",
+  "end": "2027-03-14T16:00:00+00:00",
+  "status": "dated",
+  "level": "forensics",
+  "tags": [
+   "Forensics category",
+   "Jeopardy"
+  ],
+  "where": "Online",
+  "cost": "Restrictions: Open",
+  "url": "https://ctf.jerseyctf.com/",
+  "ctftime": "https://ctftime.org/event/3458/",
+  "weight": 47.14,
+  "source": "CTFtime",
+  "matched": [
+   "forensic"
+  ]
  },
  {
   "title": "SANS Holiday Hack Challenge 2026: The Pyramid on the Ice",

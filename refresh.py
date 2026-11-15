@@ -250,6 +250,7 @@ def page(title, active, body, desc, path):
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="style.css">
 <script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+<script data-goatcounter="https://dfirctfboard.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head><body>
 <header class="top"><div class="wrap">
   <a class="logo" href="index.html"><span class="mark">SV</span><span><b>{esc(c["brand"])}</b> <span class="sub">CTF Board</span></span></a>
