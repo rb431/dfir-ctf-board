@@ -11,6 +11,7 @@ import argparse, datetime as dt, hashlib, html, json, re, sys, time, urllib.pars
 from pathlib import Path
 import shutil
 import yaml
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
 DATA, OUT = ROOT / "data", ROOT / "public"
@@ -328,6 +329,16 @@ DISCLOSURE = '''<section class="disclosure" id="disclosure"><h2>Affiliate disclo
 <p>Some links on this site are affiliate links, including Hack The Box. If you sign up or buy through them, the DFIR CTF Board may earn a commission at no extra cost to you. Listings are never paid placements: events are included only because they are DFIR, forensics or blue-team challenges.</p>
 <p>Affiliate links are marked and open in a new tab.</p></section>'''
 
+
+def calendar_update_label(when=None):
+    """Visible 'Last CTF calendar update' stamp in America/New_York, always labeled ET."""
+    if when is None:
+        when = dt.datetime.now(dt.timezone.utc)
+    elif when.tzinfo is None:
+        when = when.replace(tzinfo=dt.timezone.utc)
+    et = when.astimezone(ZoneInfo("America/New_York"))
+    return et.strftime("%b %-d, %Y, %-I:%M %p ET")
+
 def page(title, active, body, desc, path):
     c = CFG; canon = c["base_url"].rstrip("/") + "/" + path
     blog_url = esc((c.get("blog") or {}).get("url") or "https://securityvolition.com/blog/")
@@ -359,7 +370,7 @@ def page(title, active, body, desc, path):
 </div></header>
 <main class="wrap">{body}</main>
 <footer><div class="wrap">
-<p>A <a href="{esc(c["brand_url"])}">{esc(c["brand"])}</a> project · <a href="{blog_url}" rel="noopener">Blog</a> · Data from <a href="https://ctftime.org/">CTFtime</a>, organizer pages and <a href="https://aboutdfir.com/education/challenges-ctfs/">AboutDFIR</a> · Last built {dt.datetime.now(dt.timezone.utc):%Y-%m-%d %H:%M} UTC</p>
+<p>A <a href="{esc(c["brand_url"])}">{esc(c["brand"])}</a> project · <a href="{blog_url}" rel="noopener">Blog</a> · Data from <a href="https://ctftime.org/">CTFtime</a>, organizer pages and <a href="https://aboutdfir.com/education/challenges-ctfs/">AboutDFIR</a> · Last CTF calendar update: {esc(calendar_update_label())}</p>
 <p>Some links are affiliate links. <a href="about.html#disclosure">Affiliate disclosure</a></p></div></footer>
 </body></html>'''
 
@@ -375,7 +386,7 @@ def build(offline=False):
 <p class="stats"><b>{len(dated)}</b> dated events in the next {CFG["window_days"]} days · <b>{n_dfir}</b> DFIR-focused · <b>{len(arch)}</b> archived challenges</p></section>'''
     posts = fetch_blog_posts(3)
     body = hero + train_box() + blog_box(posts) + SPONSOR + f'''<h2 id="dated">Upcoming — confirmed dates</h2>
-<p class="note">Times for CTFtime events are in UTC. "Forensics category" = general CTF that lists forensics challenges. Last CTFtime pull: {esc((fetched or "")[:16].replace("T"," "))} UTC.</p>{filt}
+<p class="note">Times for CTFtime events are in UTC. "Forensics category" = general CTF that lists forensics challenges. Last CTF calendar update: {esc(calendar_update_label())}.</p>{filt}
 <div class="list" id="dated">{"".join(event_card(e) for e in dated)}</div>
 <h2>Announced, date TBA</h2><p class="note">Events whose next date isn't confirmed by the organizer yet. Registration may still be coming soon.</p>
 <div class="list" id="tba">{"".join(event_card(e) for e in tba)}</div>
