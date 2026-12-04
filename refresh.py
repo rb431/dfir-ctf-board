@@ -63,13 +63,15 @@ def ctftime_events(offline=False):
         if end < now: continue
         tags = ["DFIR focus" if level == "dfir" else "Forensics category", e.get("format") or "CTF"]
         if e.get("onsite"): tags.append("Onsite")
-        out.append(dict(
+        ev = dict(
             title=e["title"], organizer=", ".join(o["name"] for o in e.get("organizers", [])) or "—",
             start=start, end=end, status="dated", level=level, tags=tags,
             where=("Onsite: " + (e.get("location") or "see site")) if e.get("onsite") else "Online",
-            cost=f"Restrictions: {e.get('restrictions') or 'Open'}",
+            cost="free",
+            restrictions=e.get("restrictions") or "Open",
             url=e.get("url") or e["ctftime_url"], ctftime=e["ctftime_url"],
-            weight=e.get("weight"), source="CTFtime", matched=hits))
+            weight=e.get("weight"), source="CTFtime", matched=hits)
+        out.append(normalize_cost(ev))
     return out, blob.get("fetched")
 
 # ---------------------------------------------------------------- curated
@@ -86,10 +88,92 @@ def curated_events():
     for it in items:
         it = dict(it); it["start"] = as_dt(it.get("start")); it["end"] = as_dt(it.get("end"), True)
         if it["status"] == "dated" and it["end"] and it["end"] < now: continue
-        it.setdefault("level", "dfir"); it["source"] = "Verified"; out.append(it)
+        it.setdefault("level", "dfir"); it["source"] = "Verified"
+        out.append(normalize_cost(it))
     return out
 
+# ---------------------------------------------------------------- cost
+_PRICE_RE = re.compile(r"^[\$£€]\s?\d+(?:[.,]\d+)?(?:\s*(?:/\s*\w+|per\s+\w+)?)?$", re.I)
+
+def infer_cost(raw):
+    """Infer (cost, price, cost_note) from a freeform source string. Default is free."""
+    text = "" if raw is None else str(raw).strip()
+    if not text:
+        return "free", None, None
+    low = text.lower()
+    if low == "free":
+        return "free", None, None
+    if low in ("paid",):
+        return "paid", None, None
+    if low in ("freemium", "free tier", "free tier + paid"):
+        note = None if low == "freemium" else text
+        return "freemium", None, note
+    if _PRICE_RE.match(text):
+        return "paid", text, None
+    if "free tier" in low:
+        return "freemium", None, text
+    if "paid" in low:
+        # Longer mixed notes stay in cost_note; short ones go on the badge.
+        if len(text) <= 28:
+            return "paid", text, None
+        return "paid", None, text
+    if low.startswith("restrictions:"):
+        return "free", None, text
+    if low.startswith("free"):
+        return "free", None, text
+    return "free", None, text
+
+def normalize_cost(ev):
+    """Set cost to 'free', 'freemium', or 'paid', plus optional price / cost_note / restrictions."""
+    ev = dict(ev)
+    raw = ev.get("cost")
+    given_price = ev.get("price")
+    given_note = ev.get("cost_note")
+    if isinstance(raw, str) and raw.strip().lower() in ("free", "paid", "freemium"):
+        ev["cost"] = raw.strip().lower()
+    else:
+        cost, price, note = infer_cost(raw)
+        ev["cost"] = cost
+        if not given_price and price:
+            ev["price"] = price
+        if not given_note and note:
+            ev["cost_note"] = note
+    if given_price is not None and str(given_price).strip():
+        ev["price"] = str(given_price).strip()
+    if given_note is not None and str(given_note).strip():
+        ev["cost_note"] = str(given_note).strip()
+    if ev.get("price") == "":
+        ev.pop("price", None)
+    if ev.get("cost_note") == "":
+        ev.pop("cost_note", None)
+    return ev
+
+def cost_badge(ev):
+    kind = ev.get("cost") or "free"
+    price = ev.get("price")
+    if kind == "paid":
+        label = f"Paid · {price}" if price else "Paid"
+        cls = "paid"
+    elif kind == "freemium":
+        label = "Free tier"
+        cls = "freemium"
+    else:
+        label = "Free"
+        cls = "free"
+    return f'<span class="badge cost {cls}">{esc(label)}</span>'
+
+def event_meta(ev):
+    bits = [ev.get("organizer"), ev.get("where")]
+    if ev.get("cost_note"):
+        bits.append(ev["cost_note"])
+    else:
+        r = ev.get("restrictions")
+        if r and str(r).strip().lower() not in ("open", ""):
+            bits.append(f"Restrictions: {r}")
+    return " · ".join(esc(b) for b in bits if b)
+
 # ---------------------------------------------------------------- rendering
+
 def fmt_range(s, e, has_time):
     if not s: return ""
     if has_time:
@@ -114,12 +198,13 @@ def event_card(ev):
     attrs = AFF_ATTRS if is_aff else 'rel="noopener"'
     aff_mark = ' <span class="aff-mark">(affiliate link)</span>' if is_aff else ""
     month = f'<div class="cal"><b>{ev["start"]:%b}</b><span>{ev["start"]:%-d}</span></div>' if ev["status"] == "dated" else '<div class="cal tbd"><b>—</b><span>?</span></div>'
-    return f'''<article class="card {esc(ev.get("level"))}" data-level="{esc(ev.get("level"))}">
+    cost = ev.get("cost") or "free"
+    return f'''<article class="card {esc(ev.get("level"))}" data-level="{esc(ev.get("level"))}" data-cost="{esc(cost)}">
   {month}
   <div class="body">
-    <h3><a href="{esc(href)}" {attrs}>{esc(ev["title"])}</a>{aff_mark} {badge}</h3>
+    <h3><a href="{esc(href)}" {attrs}>{esc(ev["title"])}</a>{aff_mark} {cost_badge(ev)} {badge}</h3>
     <p class="when">{when}</p>
-    <p class="meta">{esc(ev.get("organizer"))} · {esc(ev.get("where"))} · {esc(ev.get("cost"))} · {src}</p>
+    <p class="meta">{event_meta(ev)} · {src}</p>
     <div class="tags">{tag_html(ev.get("tags", []))}</div>
   </div>
 </article>'''
@@ -223,12 +308,12 @@ def newsletter(small=False):
 </section>'''
     return f'''<section class="newsletter" id="newsletter">
   <h2>Get the weekly DFIR CTF digest</h2>
-  <p>New forensics & blue-team challenges, deadlines, and fresh write-ups — one short email a week.</p>
+  <p>New free and paid forensics & blue-team challenges, clearly marked, plus deadlines and write-ups — one short email a week.</p>
   {embed}
   <p class="fallback">Form not loading? <a href="{url}" rel="noopener">Subscribe</a></p>
 </section>'''
 ABOUT = '''<section class="about" id="about"><h2>About</h2>
-<p><strong>Security Volition CTF Board</strong> is a free, community-run calendar of digital forensics &amp; incident response (DFIR), forensics and blue-team challenges, plus an archive of past challenges with links to their evidence files and public write-ups. It is built by a DFIR incident response leader for the community: no hype, no invented dates. Events from CTFtime are refreshed automatically; vendor and community events are checked against the organizer's own page, and anything without a confirmed date is clearly marked <em>TBA</em>.</p>
+<p><strong>Security Volition CTF Board</strong> is a community-run calendar of free and paid digital forensics &amp; incident response (DFIR), forensics and blue-team challenges, clearly marked, plus an archive of past challenges with links to their evidence files and public write-ups. It is built by a DFIR incident response leader for the community: no hype, no invented dates. Events from CTFtime are refreshed automatically; vendor and community events are checked against the organizer's own page, and anything without a confirmed date is clearly marked <em>TBA</em>.</p>
 <p>Spotted a missing CTF or a broken link? <a href="mailto:ctf@securityvolition.com">Tell us</a> <small>(placeholder address)</small>.</p></section>'''
 
 DISCLOSURE = '''<section class="disclosure" id="disclosure"><h2>Affiliate disclosure</h2>
@@ -273,21 +358,20 @@ def page(title, active, body, desc, path):
 def build(offline=False):
     ct, fetched = ctftime_events(offline)
     cur = curated_events()
-    dated = sorted([e for e in cur + ct if e["status"] == "dated"], key=lambda e: e["start"])
+    dated = sorted([e for e in cur + ct if e["status"] == "dated" and e.get("start")], key=lambda e: e["start"])
     tba = [e for e in cur if e["status"] == "tba"]; always = [e for e in cur if e["status"] == "always_on"]
     arch = sorted(yaml.safe_load((DATA / "archive.yaml").read_text()), key=lambda a: -a["year"])
     n_dfir = sum(1 for e in dated if e.get("level") == "dfir")
-    filt = '''<div class="filters" role="group" aria-label="Filter"><button data-f="all" class="on">All</button><button data-f="dfir">DFIR-focused</button><button data-f="forensics">Has forensics category</button></div>
-<script>document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('#dated .card').forEach(c=>c.hidden=!(b.dataset.f==='all'||c.dataset.level===b.dataset.f));});</script>'''
+    filt = '<div class="filters" aria-label="Filters">\n  <div class="filter-group" role="group" aria-label="Focus">\n    <span class="filter-label">Focus</span>\n    <button type="button" data-f="all" class="on" aria-pressed="true">All</button>\n    <button type="button" data-f="dfir" aria-pressed="false">DFIR-focused</button>\n    <button type="button" data-f="forensics" aria-pressed="false">Has forensics category</button>\n  </div>\n  <div class="filter-group" role="group" aria-label="Cost">\n    <span class="filter-label">Cost</span>\n    <button type="button" data-cost="all" class="on" aria-pressed="true">All</button>\n    <button type="button" data-cost="free" aria-pressed="false">Free</button>\n    <button type="button" data-cost="freemium" aria-pressed="false">Free tier</button>\n    <button type="button" data-cost="paid" aria-pressed="false">Paid</button>\n  </div>\n</div>\n<script>\n(function(){\n  const root=document.querySelector(".filters");\n  if(!root) return;\n  const sel=(key,attr)=>{const b=root.querySelector("["+attr+\'][aria-pressed="true"]\');return b?b.dataset[key]:"all"};\n  const apply=()=>{\n    const focus=sel("f","data-f"), cost=sel("cost","data-cost");\n    document.querySelectorAll("main .list .card").forEach(c=>{\n      c.hidden=!( (focus==="all"||c.dataset.level===focus) && (cost==="all"||c.dataset.cost===cost) );\n    });\n  };\n  root.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{\n    const group=b.closest("[role=group]");\n    group.querySelectorAll("button").forEach(x=>{\n      const on=x===b;\n      x.classList.toggle("on",on);\n      x.setAttribute("aria-pressed",on?"true":"false");\n    });\n    apply();\n  }));\n})();\n</script>'
     hero = f'''<section class="hero has-grid"><h1>DFIR &amp; blue-team CTFs, in one place.</h1><p>{esc(CFG["tagline"])}</p>
 <p class="stats"><b>{len(dated)}</b> dated events in the next {CFG["window_days"]} days · <b>{n_dfir}</b> DFIR-focused · <b>{len(arch)}</b> archived challenges</p></section>'''
     posts = fetch_blog_posts(3)
     body = hero + train_box() + blog_box(posts) + SPONSOR + f'''<h2 id="dated">Upcoming — confirmed dates</h2>
 <p class="note">Times for CTFtime events are in UTC. "Forensics category" = general CTF that lists forensics challenges. Last CTFtime pull: {esc((fetched or "")[:16].replace("T"," "))} UTC.</p>{filt}
 <div class="list" id="dated">{"".join(event_card(e) for e in dated)}</div>
-<h2>Announced, date TBA</h2><p class="note">Recurring events whose next date isn't confirmed by the organizer yet.</p>
-<div class="list">{"".join(event_card(e) for e in tba)}</div>
-<h2>Always-on practice platforms</h2><div class="list">{"".join(event_card(e) for e in always)}</div>
+<h2>Announced, date TBA</h2><p class="note">Events whose next date isn't confirmed by the organizer yet. Registration may still be coming soon.</p>
+<div class="list" id="tba">{"".join(event_card(e) for e in tba)}</div>
+<h2>Always-on practice platforms</h2><div class="list" id="always">{"".join(event_card(e) for e in always)}</div>
 {newsletter()}{ABOUT}'''
     OUT.mkdir(exist_ok=True)
     (OUT / "index.html").write_text(page(f'{CFG["site_name"]} — Upcoming DFIR & forensics CTFs', "up", body, CFG["tagline"], ""))
@@ -306,7 +390,14 @@ def build(offline=False):
         for item in assets_src.iterdir():
             if item.is_file():
                 shutil.copy2(item, assets_dst / item.name)
-    (OUT / "events.json").write_text(json.dumps([{k: (v.isoformat() if isinstance(v, dt.datetime) else v) for k, v in e.items()} for e in dated + tba + always], indent=1, default=str))
+    def event_json(e):
+        out = {}
+        for k, v in e.items():
+            if v is None:
+                continue
+            out[k] = v.isoformat() if isinstance(v, dt.datetime) else v
+        return out
+    (OUT / "events.json").write_text(json.dumps([event_json(e) for e in dated + tba + always], indent=1, default=str))
     print(f"Built: {len(dated)} dated ({n_dfir} DFIR-focused, {len(dated)-n_dfir} forensics-category), {len(tba)} TBA, {len(always)} always-on, {len(arch)} archive")
     return dated, tba, always, arch
 

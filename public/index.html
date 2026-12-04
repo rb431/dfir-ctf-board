@@ -2,10 +2,10 @@
 <meta name="impact-site-verification" value="9b114c7c-4e3f-418d-93a8-f9922d272b54">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Security Volition CTF Board — Upcoming DFIR &amp; forensics CTFs</title>
-<meta name="description" content="Upcoming DFIR, forensics &amp; blue-team CTFs — plus an archive of past challenges with evidence and write-ups.">
+<meta name="description" content="Free and paid DFIR, forensics &amp; blue-team CTFs, clearly marked — plus an archive of past challenges with evidence and write-ups.">
 <link rel="canonical" href="https://ctf.securityvolition.com/">
 <meta name="theme-color" content="#0B1520">
-<meta property="og:title" content="Security Volition CTF Board — Upcoming DFIR &amp; forensics CTFs"><meta property="og:description" content="Upcoming DFIR, forensics &amp; blue-team CTFs — plus an archive of past challenges with evidence and write-ups.">
+<meta property="og:title" content="Security Volition CTF Board — Upcoming DFIR &amp; forensics CTFs"><meta property="og:description" content="Free and paid DFIR, forensics &amp; blue-team CTFs, clearly marked — plus an archive of past challenges with evidence and write-ups.">
 <meta property="og:url" content="https://ctf.securityvolition.com/"><meta property="og:type" content="website"><meta property="og:site_name" content="Security Volition CTF Board">
 <meta property="og:image" content="https://ctf.securityvolition.com/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -22,7 +22,7 @@
   <a class="logo" href="index.html"><img class="logo-mark" src="assets/logo-icon.svg" alt="" width="33" height="46"><span class="logo-type"><span class="name"><span class="w1">Security</span> <span class="w2">Volition</span></span><span class="sub">CTF Board</span></span></a>
   <nav><a href="index.html" aria-current=page>Upcoming</a><a href="archive.html">Archive</a><a href="about.html">About</a><a href="https://securityvolition.com/blog/" rel="noopener">Blog</a><a class="cta" href="#newsletter">Subscribe</a></nav>
 </div></header>
-<main class="wrap"><section class="hero has-grid"><h1>DFIR &amp; blue-team CTFs, in one place.</h1><p>Upcoming DFIR, forensics &amp; blue-team CTFs — plus an archive of past challenges with evidence and write-ups.</p>
+<main class="wrap"><section class="hero has-grid"><h1>DFIR &amp; blue-team CTFs, in one place.</h1><p>Free and paid DFIR, forensics &amp; blue-team CTFs, clearly marked — plus an archive of past challenges with evidence and write-ups.</p>
 <p class="stats"><b>12</b> dated events in the next 120 days · <b>3</b> DFIR-focused · <b>45</b> archived challenges</p></section><aside class="train" aria-label="Train for DFIR CTFs (affiliate links)">
   <h2>Train for DFIR CTFs <span class="aff-label">Affiliate links</span></h2>
   <ul>
@@ -39,191 +39,234 @@
   <span class="ph-label">PLACEHOLDER · Sponsor banner (728×90 / responsive)</span>
   <p>Your DFIR tool or training here. <a href="mailto:sponsor@securityvolition.com">Sponsor this board</a> <small>(placeholder contact)</small></p>
 </aside><h2 id="dated">Upcoming — confirmed dates</h2>
-<p class="note">Times for CTFtime events are in UTC. "Forensics category" = general CTF that lists forensics challenges. Last CTFtime pull: 2026-12-04 02:22 UTC.</p><div class="filters" role="group" aria-label="Filter"><button data-f="all" class="on">All</button><button data-f="dfir">DFIR-focused</button><button data-f="forensics">Has forensics category</button></div>
-<script>document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('#dated .card').forEach(c=>c.hidden=!(b.dataset.f==='all'||c.dataset.level===b.dataset.f));});</script>
-<div class="list" id="dated"><article class="card forensics" data-level="forensics">
+<p class="note">Times for CTFtime events are in UTC. "Forensics category" = general CTF that lists forensics challenges. Last CTFtime pull: 2026-12-04 02:22 UTC.</p><div class="filters" aria-label="Filters">
+  <div class="filter-group" role="group" aria-label="Focus">
+    <span class="filter-label">Focus</span>
+    <button type="button" data-f="all" class="on" aria-pressed="true">All</button>
+    <button type="button" data-f="dfir" aria-pressed="false">DFIR-focused</button>
+    <button type="button" data-f="forensics" aria-pressed="false">Has forensics category</button>
+  </div>
+  <div class="filter-group" role="group" aria-label="Cost">
+    <span class="filter-label">Cost</span>
+    <button type="button" data-cost="all" class="on" aria-pressed="true">All</button>
+    <button type="button" data-cost="free" aria-pressed="false">Free</button>
+    <button type="button" data-cost="freemium" aria-pressed="false">Free tier</button>
+    <button type="button" data-cost="paid" aria-pressed="false">Paid</button>
+  </div>
+</div>
+<script>
+(function(){
+  const root=document.querySelector(".filters");
+  if(!root) return;
+  const sel=(key,attr)=>{const b=root.querySelector("["+attr+'][aria-pressed="true"]');return b?b.dataset[key]:"all"};
+  const apply=()=>{
+    const focus=sel("f","data-f"), cost=sel("cost","data-cost");
+    document.querySelectorAll("main .list .card").forEach(c=>{
+      c.hidden=!( (focus==="all"||c.dataset.level===focus) && (cost==="all"||c.dataset.cost===cost) );
+    });
+  };
+  root.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{
+    const group=b.closest("[role=group]");
+    group.querySelectorAll("button").forEach(x=>{
+      const on=x===b;
+      x.classList.toggle("on",on);
+      x.setAttribute("aria-pressed",on?"true":"false");
+    });
+    apply();
+  }));
+})();
+</script>
+<div class="list" id="dated"><article class="card forensics" data-level="forensics" data-cost="free">
   <div class="cal"><b>Dec</b><span>4</span></div>
   <div class="body">
-    <h3><a href="https://tuctf.com/" rel="noopener">TUCTF 2026</a> </h3>
+    <h3><a href="https://tuctf.com/" rel="noopener">TUCTF 2026</a> <span class="badge cost free">Free</span> </h3>
     <p class="when">Fri Dec 4, 2026 · 10:00 UTC → Sun Dec 6 · 18:00 UTC</p>
-    <p class="meta">ascii overflow · Online · Restrictions: Open · <a href="https://ctftime.org/event/3518/" rel="noopener">CTFtime listing</a></p>
+    <p class="meta">ascii overflow · Online · <a href="https://ctftime.org/event/3518/" rel="noopener">CTFtime listing</a></p>
     <div class="tags"><span class="tag">Forensics category</span><span class="tag">Jeopardy</span></div>
   </div>
-</article><article class="card forensics" data-level="forensics">
+</article><article class="card forensics" data-level="forensics" data-cost="free">
   <div class="cal"><b>Dec</b><span>5</span></div>
   <div class="body">
-    <h3><a href="https://ctf.openpandora.tech/" rel="noopener">Human vs Machine 01</a> </h3>
+    <h3><a href="https://ctf.openpandora.tech/" rel="noopener">Human vs Machine 01</a> <span class="badge cost free">Free</span> </h3>
     <p class="when">Sat Dec 5, 2026 · 18:00 UTC → Mon Dec 7 · 06:00 UTC</p>
-    <p class="meta">Little Hot Peppers · Online · Restrictions: Open · <a href="https://ctftime.org/event/3519/" rel="noopener">CTFtime listing</a></p>
+    <p class="meta">Little Hot Peppers · Online · <a href="https://ctftime.org/event/3519/" rel="noopener">CTFtime listing</a></p>
     <div class="tags"><span class="tag">Forensics category</span><span class="tag">Jeopardy</span></div>
   </div>
-</article><article class="card forensics" data-level="forensics">
+</article><article class="card forensics" data-level="forensics" data-cost="free">
   <div class="cal"><b>Dec</b><span>11</span></div>
   <div class="body">
-    <h3><a href="https://nitectf.cryptonitemit.in/" rel="noopener">niteCTF 2026</a> </h3>
+    <h3><a href="https://nitectf.cryptonitemit.in/" rel="noopener">niteCTF 2026</a> <span class="badge cost free">Free</span> </h3>
     <p class="when">Fri Dec 11, 2026 · 12:00 UTC → Sun Dec 13 · 12:00 UTC</p>
-    <p class="meta">Cryptonite · Online · Restrictions: Open · <a href="https://ctftime.org/event/3367/" rel="noopener">CTFtime listing</a></p>
+    <p class="meta">Cryptonite · Online · <a href="https://ctftime.org/event/3367/" rel="noopener">CTFtime listing</a></p>
     <div class="tags"><span class="tag">Forensics category</span><span class="tag">Jeopardy</span></div>
   </div>
-</article><article class="card dfir" data-level="dfir">
+</article><article class="card dfir" data-level="dfir" data-cost="paid">
   <div class="cal"><b>Dec</b><span>17</span></div>
   <div class="body">
-    <h3><a href="https://www.sans.org/cyber-ranges/upcoming-netwars-tournament" rel="noopener">SANS DFIR NetWars — Amsterdam</a> </h3>
+    <h3><a href="https://www.sans.org/cyber-ranges/upcoming-netwars-tournament" rel="noopener">SANS DFIR NetWars — Amsterdam</a> <span class="badge cost paid">Paid</span> </h3>
     <p class="when">Dec 17–18, 2026</p>
     <p class="meta">SANS Institute · Amsterdam, NL (in person only) · Free with a 4–6 day SANS course; paid standalone registration · <a href="https://www.sans.org/cyber-security-training-events/amsterdam-december-2026" rel="noopener">verified source</a></p>
     <div class="tags"><span class="tag">DFIR</span><span class="tag">Threat hunting</span><span class="tag">Malware</span></div>
   </div>
-</article><article class="card dfir" data-level="dfir">
+</article><article class="card dfir" data-level="dfir" data-cost="free">
   <div class="cal"><b>Dec</b><span>19</span></div>
   <div class="body">
-    <h3><a href="https://www.cyber-ninja-ctf.fr/" rel="noopener">Cyber Ninja CTF 2026 - BLACKOUT</a> </h3>
+    <h3><a href="https://www.cyber-ninja-ctf.fr/" rel="noopener">Cyber Ninja CTF 2026 - BLACKOUT</a> <span class="badge cost free">Free</span> </h3>
     <p class="when">Sat Dec 19, 2026 · 09:00 UTC → Sun Dec 20 · 09:00 UTC</p>
     <p class="meta">OteriHack · Online · Restrictions: Individual · <a href="https://ctftime.org/event/3490/" rel="noopener">CTFtime listing</a></p>
     <div class="tags"><span class="tag">DFIR focus</span><span class="tag">Jeopardy</span></div>
   </div>
-</article><article class="card forensics" data-level="forensics">
+</article><article class="card forensics" data-level="forensics" data-cost="free">
   <div class="cal"><b>Dec</b><span>19</span></div>
   <div class="body">
-    <h3><a href="https://backdoor.infoseciitr.in/" rel="noopener">BackdoorCTF 2026</a> </h3>
+    <h3><a href="https://backdoor.infoseciitr.in/" rel="noopener">BackdoorCTF 2026</a> <span class="badge cost free">Free</span> </h3>
     <p class="when">Sat Dec 19, 2026 · 12:00 UTC → Sun Dec 20 · 12:00 UTC</p>
-    <p class="meta">InfoSecIITR · Online · Restrictions: Open · <a href="https://ctftime.org/event/3472/" rel="noopener">CTFtime listing</a></p>
+    <p class="meta">InfoSecIITR · Online · <a href="https://ctftime.org/event/3472/" rel="noopener">CTFtime listing</a></p>
     <div class="tags"><span class="tag">Forensics category</span><span class="tag">Jeopardy</span></div>
   </div>
-</article><article class="card forensics" data-level="forensics">
+</article><article class="card forensics" data-level="forensics" data-cost="free">
   <div class="cal"><b>Dec</b><span>26</span></div>
   <div class="body">
-    <h3><a href="http://ctf.idktheflag.sh/" rel="noopener">idktheCTF 2026</a> </h3>
+    <h3><a href="http://ctf.idktheflag.sh/" rel="noopener">idktheCTF 2026</a> <span class="badge cost free">Free</span> </h3>
     <p class="when">Sat Dec 26, 2026 · 01:00 UTC → Mon Dec 28 · 04:59 UTC</p>
-    <p class="meta">idktheflag · Online · Restrictions: Open · <a href="https://ctftime.org/event/3429/" rel="noopener">CTFtime listing</a></p>
+    <p class="meta">idktheflag · Online · <a href="https://ctftime.org/event/3429/" rel="noopener">CTFtime listing</a></p>
     <div class="tags"><span class="tag">Forensics category</span><span class="tag">Jeopardy</span></div>
   </div>
-</article><article class="card forensics" data-level="forensics">
+</article><article class="card forensics" data-level="forensics" data-cost="free">
   <div class="cal"><b>Jan</b><span>2</span></div>
   <div class="body">
-    <h3><a href="https://gaian.space/ctf" rel="noopener">GaianSpace Perihelion CTF 2027</a> </h3>
+    <h3><a href="https://gaian.space/ctf" rel="noopener">GaianSpace Perihelion CTF 2027</a> <span class="badge cost free">Free</span> </h3>
     <p class="when">Sat Jan 2, 2027 · 18:00 UTC → Sun Jan 3 · 18:00 UTC</p>
-    <p class="meta">GaianSpace · Online · Restrictions: Open · <a href="https://ctftime.org/event/3492/" rel="noopener">CTFtime listing</a></p>
+    <p class="meta">GaianSpace · Online · <a href="https://ctftime.org/event/3492/" rel="noopener">CTFtime listing</a></p>
     <div class="tags"><span class="tag">Forensics category</span><span class="tag">Jeopardy</span></div>
   </div>
-</article><article class="card forensics" data-level="forensics">
+</article><article class="card forensics" data-level="forensics" data-cost="free">
   <div class="cal"><b>Jan</b><span>9</span></div>
   <div class="body">
-    <h3><a href="https://ctf.uoftctf.org/" rel="noopener">UofTCTF 2027</a> </h3>
+    <h3><a href="https://ctf.uoftctf.org/" rel="noopener">UofTCTF 2027</a> <span class="badge cost free">Free</span> </h3>
     <p class="when">Sat Jan 9, 2027 · 00:00 UTC → Mon Jan 11 · 00:00 UTC</p>
-    <p class="meta">UofTCTF · Online · Restrictions: Open · <a href="https://ctftime.org/event/3508/" rel="noopener">CTFtime listing</a></p>
+    <p class="meta">UofTCTF · Online · <a href="https://ctftime.org/event/3508/" rel="noopener">CTFtime listing</a></p>
     <div class="tags"><span class="tag">Forensics category</span><span class="tag">Jeopardy</span></div>
   </div>
-</article><article class="card dfir" data-level="dfir">
+</article><article class="card dfir" data-level="dfir" data-cost="free">
   <div class="cal"><b>Feb</b><span>1</span></div>
   <div class="body">
-    <h3><a href="https://www.guardians.sk/guardians-2027/" rel="noopener">Guardians 2027 — blue-team CTF (online qualifier)</a> </h3>
+    <h3><a href="https://www.guardians.sk/guardians-2027/" rel="noopener">Guardians 2027 — blue-team CTF (online qualifier)</a> <span class="badge cost free">Free</span> </h3>
     <p class="when">Feb 1–14, 2027</p>
-    <p class="meta">Guardians (Slovakia) · Online qualifier; finale Feb 25, 2027 in Bratislava · Free · <a href="https://www.guardians.sk/guardians-2027/" rel="noopener">verified source</a></p>
+    <p class="meta">Guardians (Slovakia) · Online qualifier; finale Feb 25, 2027 in Bratislava · <a href="https://www.guardians.sk/guardians-2027/" rel="noopener">verified source</a></p>
     <div class="tags"><span class="tag">Blue team</span><span class="tag">DFIR</span><span class="tag">Incident response</span><span class="tag">SIEM</span></div>
   </div>
-</article><article class="card forensics" data-level="forensics">
+</article><article class="card forensics" data-level="forensics" data-cost="free">
   <div class="cal"><b>Mar</b><span>13</span></div>
   <div class="body">
-    <h3><a href="https://ctf.jerseyctf.com/" rel="noopener">JerseyCTF VII</a> </h3>
+    <h3><a href="https://ctf.jerseyctf.com/" rel="noopener">JerseyCTF VII</a> <span class="badge cost free">Free</span> </h3>
     <p class="when">Sat Mar 13, 2027 · 17:00 UTC → Sun Mar 14 · 16:00 UTC</p>
-    <p class="meta">Highlander Hackers · Online · Restrictions: Open · <a href="https://ctftime.org/event/3458/" rel="noopener">CTFtime listing</a></p>
+    <p class="meta">Highlander Hackers · Online · <a href="https://ctftime.org/event/3458/" rel="noopener">CTFtime listing</a></p>
     <div class="tags"><span class="tag">Forensics category</span><span class="tag">Jeopardy</span></div>
   </div>
-</article><article class="card forensics" data-level="forensics">
+</article><article class="card forensics" data-level="forensics" data-cost="free">
   <div class="cal"><b>Mar</b><span>20</span></div>
   <div class="body">
-    <h3><a href="https://undutmaning.se/" rel="noopener">Undutmaning 2027</a> </h3>
+    <h3><a href="https://undutmaning.se/" rel="noopener">Undutmaning 2027</a> <span class="badge cost free">Free</span> </h3>
     <p class="when">Sat Mar 20, 2027 · 11:00 UTC → Sat Mar 20 · 19:00 UTC</p>
-    <p class="meta">Undutmaning · Online · Restrictions: Open · <a href="https://ctftime.org/event/3481/" rel="noopener">CTFtime listing</a></p>
+    <p class="meta">Undutmaning · Online · <a href="https://ctftime.org/event/3481/" rel="noopener">CTFtime listing</a></p>
     <div class="tags"><span class="tag">Forensics category</span><span class="tag">Jeopardy</span></div>
   </div>
 </article></div>
-<h2>Announced, date TBA</h2><p class="note">Recurring events whose next date isn't confirmed by the organizer yet.</p>
-<div class="list"><article class="card dfir" data-level="dfir">
+<h2>Announced, date TBA</h2><p class="note">Events whose next date isn't confirmed by the organizer yet. Registration may still be coming soon.</p>
+<div class="list" id="tba"><article class="card dfir" data-level="dfir" data-cost="paid">
   <div class="cal tbd"><b>—</b><span>?</span></div>
   <div class="body">
-    <h3><a href="https://www.sans.org/cyber-ranges/holiday-hack-challenge" rel="noopener">SANS Holiday Hack Challenge 2026: The Pyramid on the Ice</a> <span class="badge tba">Date TBA</span></h3>
+    <h3><a href="https://www.cybersquadlabs.com/" rel="noopener">Cyber Squad Labs Christmas CTF</a> <span class="badge cost paid">Paid · £29</span> <span class="badge tba">Date TBA</span></h3>
+    <p class="when">Date TBA. Immersive investigation covering digital forensics, cryptocurrency investigation, and OSINT. 3–4 hours, plus a 1-hour virtual walkthrough. Registration coming soon; waitlist at ctf@cybersquadlabs.com.</p>
+    <p class="meta">Cyber Squad Labs · Online · £29 per participant · <a href="https://www.linkedin.com/posts/cyber-squad-labs_cybersquadlabs-ctf-digitalforensics-activity-7527721944784388096-PokS" rel="noopener">verified source</a></p>
+    <div class="tags"><span class="tag">DFIR</span><span class="tag">Cryptocurrency</span><span class="tag">OSINT</span></div>
+  </div>
+</article><article class="card dfir" data-level="dfir" data-cost="free">
+  <div class="cal tbd"><b>—</b><span>?</span></div>
+  <div class="body">
+    <h3><a href="https://www.sans.org/cyber-ranges/holiday-hack-challenge" rel="noopener">SANS Holiday Hack Challenge 2026: The Pyramid on the Ice</a> <span class="badge cost free">Free</span> <span class="badge tba">Date TBA</span></h3>
     <p class="when">Launch date not announced yet (2025 opened Nov 5). Report deadline Jan 5, 2027.</p>
-    <p class="meta">SANS / Counter Hack · Online · Free · <a href="https://www.sans.org/cyber-ranges/holiday-hack-challenge" rel="noopener">verified source</a></p>
+    <p class="meta">SANS / Counter Hack · Online · <a href="https://www.sans.org/cyber-ranges/holiday-hack-challenge" rel="noopener">verified source</a></p>
     <div class="tags"><span class="tag">Various</span><span class="tag">Beginner-friendly</span></div>
   </div>
-</article><article class="card dfir" data-level="dfir">
+</article><article class="card dfir" data-level="dfir" data-cost="free">
   <div class="cal tbd"><b>—</b><span>?</span></div>
   <div class="body">
-    <h3><a href="https://www.magnetforensics.com/blog/submissions-now-open-to-present-at-magnet-user-summit-magnet-virtual-summit-2027/" rel="noopener">Magnet Virtual Summit 2027 CTF</a> <span class="badge tba">Date TBA</span></h3>
+    <h3><a href="https://www.magnetforensics.com/blog/submissions-now-open-to-present-at-magnet-user-summit-magnet-virtual-summit-2027/" rel="noopener">Magnet Virtual Summit 2027 CTF</a> <span class="badge cost free">Free</span> <span class="badge tba">Date TBA</span></h3>
     <p class="when">Summit is Feb 8–11, 2027 (online). CTF date not announced; the 2026 CTF ran on the summit&#x27;s last day.</p>
     <p class="meta">Magnet Forensics · Online · Free with summit registration (2026 pattern) · <a href="https://www.magnetforensics.com/blog/submissions-now-open-to-present-at-magnet-user-summit-magnet-virtual-summit-2027/" rel="noopener">verified source</a></p>
     <div class="tags"><span class="tag">Mobile</span><span class="tag">iOS</span><span class="tag">Android</span><span class="tag">Ciphers</span></div>
   </div>
-</article><article class="card dfir" data-level="dfir">
+</article><article class="card dfir" data-level="dfir" data-cost="free">
   <div class="cal tbd"><b>—</b><span>?</span></div>
   <div class="body">
-    <h3><a href="https://def.camp/competitions/decode-and-conquer-forensics-ctf-challenge/" rel="noopener">DefCamp — Decode and Conquer: Forensics CTF</a> <span class="badge tba">Date TBA</span></h3>
+    <h3><a href="https://def.camp/competitions/decode-and-conquer-forensics-ctf-challenge/" rel="noopener">DefCamp — Decode and Conquer: Forensics CTF</a> <span class="badge cost free">Free</span> <span class="badge tba">Date TBA</span></h3>
     <p class="when">Date unconfirmed: the page lists Nov 28–29, which looks carried over from an earlier year (DefCamp 2026 runs Nov 19–20).</p>
-    <p class="meta">DefCamp / CyberEDU · Online (CyberEDU) · Free · <a href="https://def.camp/competitions/decode-and-conquer-forensics-ctf-challenge/" rel="noopener">verified source</a></p>
+    <p class="meta">DefCamp / CyberEDU · Online (CyberEDU) · <a href="https://def.camp/competitions/decode-and-conquer-forensics-ctf-challenge/" rel="noopener">verified source</a></p>
     <div class="tags"><span class="tag">Forensics</span><span class="tag">MITRE ATT&amp;CK</span></div>
   </div>
-</article><article class="card dfir" data-level="dfir">
+</article><article class="card dfir" data-level="dfir" data-cost="paid">
   <div class="cal tbd"><b>—</b><span>?</span></div>
   <div class="body">
-    <h3><a href="https://dfirlabs.thedfirreport.com/dfirchallenge" rel="noopener">The DFIR Report — DFIR Labs Digital Forensics Challenge</a> <span class="badge tba">Date TBA</span></h3>
+    <h3><a href="https://dfirlabs.thedfirreport.com/dfirchallenge" rel="noopener">The DFIR Report — DFIR Labs Digital Forensics Challenge</a> <span class="badge cost paid">Paid · $9.99</span> <span class="badge tba">Date TBA</span></h3>
     <p class="when">Next date TBD per organizer (last one: Sep 26, 2026). 4 hours, $9.99 ticket.</p>
-    <p class="meta">The DFIR Report · Online · $9.99 · <a href="https://dfirlabs.thedfirreport.com/dfirchallenge" rel="noopener">verified source</a></p>
+    <p class="meta">The DFIR Report · Online · <a href="https://dfirlabs.thedfirreport.com/dfirchallenge" rel="noopener">verified source</a></p>
     <div class="tags"><span class="tag">DFIR</span><span class="tag">SIEM</span><span class="tag">Intrusion</span></div>
   </div>
-</article><article class="card dfir" data-level="dfir">
+</article><article class="card dfir" data-level="dfir" data-cost="free">
   <div class="cal tbd"><b>—</b><span>?</span></div>
   <div class="body">
-    <h3><a href="https://belkasoft.com/ctf" rel="noopener">BelkaCTF</a> <span class="badge tba">Date TBA</span></h3>
+    <h3><a href="https://belkasoft.com/ctf" rel="noopener">BelkaCTF</a> <span class="badge cost free">Free</span> <span class="badge tba">Date TBA</span></h3>
     <p class="when">No 2026 edition announced. Last one (#7) ran Jul 25–27, 2025.</p>
-    <p class="meta">Belkasoft · Online · Free · <a href="https://belkasoft.com/ctf" rel="noopener">verified source</a></p>
+    <p class="meta">Belkasoft · Online · <a href="https://belkasoft.com/ctf" rel="noopener">verified source</a></p>
     <div class="tags"><span class="tag">DFIR</span><span class="tag">Disk</span><span class="tag">Mobile</span></div>
   </div>
-</article><article class="card dfir" data-level="dfir">
+</article><article class="card dfir" data-level="dfir" data-cost="free">
   <div class="cal tbd"><b>—</b><span>?</span></div>
   <div class="body">
-    <h3><a href="https://ctf.cellebrite.com/login" rel="noopener">Cellebrite CTF</a> <span class="badge tba">Date TBA</span></h3>
+    <h3><a href="https://ctf.cellebrite.com/login" rel="noopener">Cellebrite CTF</a> <span class="badge cost free">Free</span> <span class="badge tba">Date TBA</span></h3>
     <p class="when">No public online 2026 date found; 2026 rounds were in-person partner events.</p>
-    <p class="meta">Cellebrite · Varies · Free · <a href="https://ctf.cellebrite.com/login" rel="noopener">verified source</a></p>
+    <p class="meta">Cellebrite · Varies · <a href="https://ctf.cellebrite.com/login" rel="noopener">verified source</a></p>
     <div class="tags"><span class="tag">Mobile</span><span class="tag">iOS</span><span class="tag">Android</span></div>
   </div>
 </article></div>
-<h2>Always-on practice platforms</h2><div class="list"><article class="card dfir" data-level="dfir">
+<h2>Always-on practice platforms</h2><div class="list" id="always"><article class="card dfir" data-level="dfir" data-cost="freemium">
   <div class="cal tbd"><b>—</b><span>?</span></div>
   <div class="body">
-    <h3><a href="https://cyberdefenders.org/blue-team-labs/" rel="noopener">CyberDefenders Blue Team Labs</a> <span class="badge on">Always on</span></h3>
+    <h3><a href="https://cyberdefenders.org/blue-team-labs/" rel="noopener">CyberDefenders Blue Team Labs</a> <span class="badge cost freemium">Free tier</span> <span class="badge on">Always on</span></h3>
     <p class="when">Always open, with new labs added regularly</p>
     <p class="meta">CyberDefenders · Online · Free tier + paid · <a href="https://cyberdefenders.org/blue-team-labs/" rel="noopener">verified source</a></p>
     <div class="tags"><span class="tag">Blue team</span><span class="tag">DFIR</span><span class="tag">Network</span><span class="tag">Endpoint</span></div>
   </div>
-</article><article class="card dfir" data-level="dfir">
+</article><article class="card dfir" data-level="dfir" data-cost="freemium">
   <div class="cal tbd"><b>—</b><span>?</span></div>
   <div class="body">
-    <h3><a href="https://blueteamlabs.online/" rel="noopener">Blue Team Labs Online</a> <span class="badge on">Always on</span></h3>
+    <h3><a href="https://blueteamlabs.online/" rel="noopener">Blue Team Labs Online</a> <span class="badge cost freemium">Free tier</span> <span class="badge on">Always on</span></h3>
     <p class="when">Always open</p>
     <p class="meta">Security Blue Team · Online · Free tier + paid · <a href="https://blueteamlabs.online/" rel="noopener">verified source</a></p>
     <div class="tags"><span class="tag">Blue team</span><span class="tag">DFIR</span><span class="tag">SOC</span></div>
   </div>
-</article><article class="card dfir" data-level="dfir">
+</article><article class="card dfir" data-level="dfir" data-cost="paid">
   <div class="cal tbd"><b>—</b><span>?</span></div>
   <div class="body">
-    <h3><a href="https://www.xintra.org/labs/" rel="noopener">XINTRA APT Emulation Labs</a> <span class="badge on">Always on</span></h3>
+    <h3><a href="https://www.xintra.org/labs/" rel="noopener">XINTRA APT Emulation Labs</a> <span class="badge cost paid">Paid</span> <span class="badge on">Always on</span></h3>
     <p class="when">Always open</p>
-    <p class="meta">XINTRA · Online · Paid · <a href="https://www.xintra.org/labs/" rel="noopener">verified source</a></p>
+    <p class="meta">XINTRA · Online · <a href="https://www.xintra.org/labs/" rel="noopener">verified source</a></p>
     <div class="tags"><span class="tag">DFIR</span><span class="tag">APT</span><span class="tag">Cloud</span></div>
   </div>
-</article><article class="card dfir" data-level="dfir">
+</article><article class="card dfir" data-level="dfir" data-cost="freemium">
   <div class="cal tbd"><b>—</b><span>?</span></div>
   <div class="body">
-    <h3><a href="https://app.hackthebox.com/sherlocks" rel="noopener">Hack The Box Sherlocks</a> <span class="badge on">Always on</span></h3>
+    <h3><a href="https://app.hackthebox.com/sherlocks" rel="noopener">Hack The Box Sherlocks</a> <span class="badge cost freemium">Free tier</span> <span class="badge on">Always on</span></h3>
     <p class="when">Always open (defensive / DFIR scenarios)</p>
     <p class="meta">Hack The Box · Online · Free tier + paid · <a href="https://www.hackthebox.com/" rel="noopener">verified source</a></p>
     <div class="tags"><span class="tag">DFIR</span><span class="tag">Blue team</span></div>
   </div>
-</article><article class="card dfir" data-level="dfir">
+</article><article class="card dfir" data-level="dfir" data-cost="freemium">
   <div class="cal tbd"><b>—</b><span>?</span></div>
   <div class="body">
-    <h3><a href="https://letsdefend.io/" rel="noopener">LetsDefend</a> <span class="badge on">Always on</span></h3>
+    <h3><a href="https://letsdefend.io/" rel="noopener">LetsDefend</a> <span class="badge cost freemium">Free tier</span> <span class="badge on">Always on</span></h3>
     <p class="when">Always open (SOC simulator &amp; challenges)</p>
     <p class="meta">LetsDefend · Online · Free tier + paid · <a href="https://letsdefend.io/" rel="noopener">verified source</a></p>
     <div class="tags"><span class="tag">SOC</span><span class="tag">Blue team</span></div>
@@ -231,13 +274,13 @@
 </article></div>
 <section class="newsletter" id="newsletter">
   <h2>Get the weekly DFIR CTF digest</h2>
-  <p>New forensics & blue-team challenges, deadlines, and fresh write-ups — one short email a week.</p>
+  <p>New free and paid forensics & blue-team challenges, clearly marked, plus deadlines and write-ups — one short email a week.</p>
   <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="9ef17098-b64a-40a9-b1b4-3d255dc6d026"></script>
   <p class="fallback">Form not loading? <a href="https://dfirctfboard.beehiiv.com/subscribe" rel="noopener">Subscribe</a></p>
 </section><section class="about" id="about"><h2>About</h2>
-<p><strong>Security Volition CTF Board</strong> is a free, community-run calendar of digital forensics &amp; incident response (DFIR), forensics and blue-team challenges, plus an archive of past challenges with links to their evidence files and public write-ups. It is built by a DFIR incident response leader for the community: no hype, no invented dates. Events from CTFtime are refreshed automatically; vendor and community events are checked against the organizer's own page, and anything without a confirmed date is clearly marked <em>TBA</em>.</p>
+<p><strong>Security Volition CTF Board</strong> is a community-run calendar of free and paid digital forensics &amp; incident response (DFIR), forensics and blue-team challenges, clearly marked, plus an archive of past challenges with links to their evidence files and public write-ups. It is built by a DFIR incident response leader for the community: no hype, no invented dates. Events from CTFtime are refreshed automatically; vendor and community events are checked against the organizer's own page, and anything without a confirmed date is clearly marked <em>TBA</em>.</p>
 <p>Spotted a missing CTF or a broken link? <a href="mailto:ctf@securityvolition.com">Tell us</a> <small>(placeholder address)</small>.</p></section></main>
 <footer><div class="wrap">
-<p>A <a href="https://securityvolition.com">Security Volition</a> project · <a href="https://securityvolition.com/blog/" rel="noopener">Blog</a> · Data from <a href="https://ctftime.org/">CTFtime</a>, organizer pages and <a href="https://aboutdfir.com/education/challenges-ctfs/">AboutDFIR</a> · Last built 2026-12-04 02:40 UTC</p>
+<p>A <a href="https://securityvolition.com">Security Volition</a> project · <a href="https://securityvolition.com/blog/" rel="noopener">Blog</a> · Data from <a href="https://ctftime.org/">CTFtime</a>, organizer pages and <a href="https://aboutdfir.com/education/challenges-ctfs/">AboutDFIR</a> · Last built 2026-12-04 15:00 UTC</p>
 <p>Some links are affiliate links. <a href="about.html#disclosure">Affiliate disclosure</a></p></div></footer>
 </body></html>

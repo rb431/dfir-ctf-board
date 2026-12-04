@@ -55,9 +55,17 @@ h2{margin:40px 0 8px;font-size:1.28rem;letter-spacing:-.02em}.note{color:var(--m
 .tag{font-size:.72rem;padding:2px 8px;border-radius:999px;background:#0D1520;border:1px solid var(--line);color:#b7c4d1}
 .badge{font-size:.7rem;padding:2px 7px;border-radius:5px;vertical-align:middle;font-weight:600}
 .badge.tba{background:#3A2C0C;color:var(--acc2)}.badge.on{background:#3A1520;color:#F3B4BA}
-.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.badge.cost{font-size:.68rem;letter-spacing:.02em;text-transform:none;border:1px solid transparent}
+.badge.cost.free{background:#15241C;color:#9BBFA8;border-color:#2A4A38}
+.badge.cost.freemium{background:#0E2428;color:#7ED4C8;border-color:#3A8A82}
+.badge.cost.paid{background:#2A2310;color:#E0B15A;border-color:#5A4A1C}
+.filters{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.filter-group{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.filter-group + .filter-group{padding-left:12px;border-left:1px solid var(--line)}
+.filter-label{font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
 .filters button{background:var(--panel);color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font:inherit;font-size:.85rem;cursor:pointer}
 .filters button.on{color:var(--cta-fg);background:var(--red);border-color:var(--red)}
+.filters button:focus-visible{outline:2px solid var(--link);outline-offset:2px}
 .yr{flex:0 0 54px;font-weight:800;color:var(--acc2);font-size:1.05rem;padding-top:2px}
 .links{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .btn{font-size:.8rem;text-decoration:none;padding:4px 9px;border-radius:6px;border:1px solid var(--line);color:var(--ink);background:#0D1520}
@@ -77,6 +85,8 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0;color:var
 @media (max-width:560px){
   .wrap{padding:0 14px}
   .card,.arc{padding:12px;gap:10px}.cal,.yr{flex-basis:46px}.hero{padding-top:28px}
+  .filter-group + .filter-group{padding-left:0;border-left:0}
+  .filters{gap:8px}
   .logo{gap:8px}.logo-mark{height:36px}.logo-type .name{font-size:.88rem;white-space:nowrap}
   .logo-type .sub{font-size:.62rem;letter-spacing:.06em;margin-top:2px}
   .top .wrap{min-height:56px;gap:10px;padding-top:6px;padding-bottom:6px}

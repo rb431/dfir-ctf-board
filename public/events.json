@@ -11,7 +11,8 @@
    "Jeopardy"
   ],
   "where": "Online",
-  "cost": "Restrictions: Open",
+  "cost": "free",
+  "restrictions": "Open",
   "url": "https://tuctf.com/",
   "ctftime": "https://ctftime.org/event/3518/",
   "weight": 0.0,
@@ -32,7 +33,8 @@
    "Jeopardy"
   ],
   "where": "Online",
-  "cost": "Restrictions: Open",
+  "cost": "free",
+  "restrictions": "Open",
   "url": "https://ctf.openpandora.tech/",
   "ctftime": "https://ctftime.org/event/3519/",
   "weight": 0.0,
@@ -53,7 +55,8 @@
    "Jeopardy"
   ],
   "where": "Online",
-  "cost": "Restrictions: Open",
+  "cost": "free",
+  "restrictions": "Open",
   "url": "https://nitectf.cryptonitemit.in/",
   "ctftime": "https://ctftime.org/event/3367/",
   "weight": 59.0,
@@ -69,7 +72,8 @@
   "end": "2026-12-18T23:59:00+00:00",
   "status": "dated",
   "where": "Amsterdam, NL (in person only)",
-  "cost": "Free with a 4\u20136 day SANS course; paid standalone registration",
+  "cost": "paid",
+  "cost_note": "Free with a 4\u20136 day SANS course; paid standalone registration",
   "tags": [
    "DFIR",
    "Threat hunting",
@@ -92,7 +96,8 @@
    "Jeopardy"
   ],
   "where": "Online",
-  "cost": "Restrictions: Individual",
+  "cost": "free",
+  "restrictions": "Individual",
   "url": "https://www.cyber-ninja-ctf.fr/",
   "ctftime": "https://ctftime.org/event/3490/",
   "weight": 0,
@@ -113,7 +118,8 @@
    "Jeopardy"
   ],
   "where": "Online",
-  "cost": "Restrictions: Open",
+  "cost": "free",
+  "restrictions": "Open",
   "url": "https://backdoor.infoseciitr.in/",
   "ctftime": "https://ctftime.org/event/3472/",
   "weight": 77.38,
@@ -134,7 +140,8 @@
    "Jeopardy"
   ],
   "where": "Online",
-  "cost": "Restrictions: Open",
+  "cost": "free",
+  "restrictions": "Open",
   "url": "http://ctf.idktheflag.sh/",
   "ctftime": "https://ctftime.org/event/3429/",
   "weight": 0.0,
@@ -155,7 +162,8 @@
    "Jeopardy"
   ],
   "where": "Online",
-  "cost": "Restrictions: Open",
+  "cost": "free",
+  "restrictions": "Open",
   "url": "https://gaian.space/ctf",
   "ctftime": "https://ctftime.org/event/3492/",
   "weight": 25.0,
@@ -176,7 +184,8 @@
    "Jeopardy"
   ],
   "where": "Online",
-  "cost": "Restrictions: Open",
+  "cost": "free",
+  "restrictions": "Open",
   "url": "https://ctf.uoftctf.org/",
   "ctftime": "https://ctftime.org/event/3508/",
   "weight": 50.0,
@@ -192,7 +201,7 @@
   "end": "2027-02-14T23:59:00+00:00",
   "status": "dated",
   "where": "Online qualifier; finale Feb 25, 2027 in Bratislava",
-  "cost": "Free",
+  "cost": "free",
   "tags": [
    "Blue team",
    "DFIR",
@@ -216,7 +225,8 @@
    "Jeopardy"
   ],
   "where": "Online",
-  "cost": "Restrictions: Open",
+  "cost": "free",
+  "restrictions": "Open",
   "url": "https://ctf.jerseyctf.com/",
   "ctftime": "https://ctftime.org/event/3458/",
   "weight": 47.14,
@@ -237,7 +247,8 @@
    "Jeopardy"
   ],
   "where": "Online",
-  "cost": "Restrictions: Open",
+  "cost": "free",
+  "restrictions": "Open",
   "url": "https://undutmaning.se/",
   "ctftime": "https://ctftime.org/event/3481/",
   "weight": 44.75,
@@ -247,20 +258,37 @@
   ]
  },
  {
+  "title": "Cyber Squad Labs Christmas CTF",
+  "organizer": "Cyber Squad Labs",
+  "status": "tba",
+  "when_note": "Date TBA. Immersive investigation covering digital forensics, cryptocurrency investigation, and OSINT. 3\u20134 hours, plus a 1-hour virtual walkthrough. Registration coming soon; waitlist at ctf@cybersquadlabs.com.",
+  "where": "Online",
+  "cost": "paid",
+  "price": "\u00a329",
+  "cost_note": "\u00a329 per participant",
+  "tags": [
+   "DFIR",
+   "Cryptocurrency",
+   "OSINT"
+  ],
+  "url": "https://www.cybersquadlabs.com/",
+  "source_link": "https://www.linkedin.com/posts/cyber-squad-labs_cybersquadlabs-ctf-digitalforensics-activity-7527721944784388096-PokS",
+  "level": "dfir",
+  "source": "Verified"
+ },
+ {
   "title": "SANS Holiday Hack Challenge 2026: The Pyramid on the Ice",
   "organizer": "SANS / Counter Hack",
   "status": "tba",
   "when_note": "Launch date not announced yet (2025 opened Nov 5). Report deadline Jan 5, 2027.",
   "where": "Online",
-  "cost": "Free",
+  "cost": "free",
   "tags": [
    "Various",
    "Beginner-friendly"
   ],
   "url": "https://www.sans.org/cyber-ranges/holiday-hack-challenge",
   "source_link": "https://www.sans.org/cyber-ranges/holiday-hack-challenge",
-  "start": null,
-  "end": null,
   "level": "dfir",
   "source": "Verified"
  },
@@ -270,7 +298,8 @@
   "status": "tba",
   "when_note": "Summit is Feb 8\u201311, 2027 (online). CTF date not announced; the 2026 CTF ran on the summit's last day.",
   "where": "Online",
-  "cost": "Free with summit registration (2026 pattern)",
+  "cost": "free",
+  "cost_note": "Free with summit registration (2026 pattern)",
   "tags": [
    "Mobile",
    "iOS",
@@ -279,8 +308,6 @@
   ],
   "url": "https://www.magnetforensics.com/blog/submissions-now-open-to-present-at-magnet-user-summit-magnet-virtual-summit-2027/",
   "source_link": "https://www.magnetforensics.com/blog/submissions-now-open-to-present-at-magnet-user-summit-magnet-virtual-summit-2027/",
-  "start": null,
-  "end": null,
   "level": "dfir",
   "source": "Verified"
  },
@@ -290,15 +317,13 @@
   "status": "tba",
   "when_note": "Date unconfirmed: the page lists Nov 28\u201329, which looks carried over from an earlier year (DefCamp 2026 runs Nov 19\u201320).",
   "where": "Online (CyberEDU)",
-  "cost": "Free",
+  "cost": "free",
   "tags": [
    "Forensics",
    "MITRE ATT&CK"
   ],
   "url": "https://def.camp/competitions/decode-and-conquer-forensics-ctf-challenge/",
   "source_link": "https://def.camp/competitions/decode-and-conquer-forensics-ctf-challenge/",
-  "start": null,
-  "end": null,
   "level": "dfir",
   "source": "Verified"
  },
@@ -308,7 +333,8 @@
   "status": "tba",
   "when_note": "Next date TBD per organizer (last one: Sep 26, 2026). 4 hours, $9.99 ticket.",
   "where": "Online",
-  "cost": "$9.99",
+  "cost": "paid",
+  "price": "$9.99",
   "tags": [
    "DFIR",
    "SIEM",
@@ -316,8 +342,6 @@
   ],
   "url": "https://dfirlabs.thedfirreport.com/dfirchallenge",
   "source_link": "https://dfirlabs.thedfirreport.com/dfirchallenge",
-  "start": null,
-  "end": null,
   "level": "dfir",
   "source": "Verified"
  },
@@ -327,7 +351,7 @@
   "status": "tba",
   "when_note": "No 2026 edition announced. Last one (#7) ran Jul 25\u201327, 2025.",
   "where": "Online",
-  "cost": "Free",
+  "cost": "free",
   "tags": [
    "DFIR",
    "Disk",
@@ -335,8 +359,6 @@
   ],
   "url": "https://belkasoft.com/ctf",
   "source_link": "https://belkasoft.com/ctf",
-  "start": null,
-  "end": null,
   "level": "dfir",
   "source": "Verified"
  },
@@ -346,7 +368,7 @@
   "status": "tba",
   "when_note": "No public online 2026 date found; 2026 rounds were in-person partner events.",
   "where": "Varies",
-  "cost": "Free",
+  "cost": "free",
   "tags": [
    "Mobile",
    "iOS",
@@ -354,8 +376,6 @@
   ],
   "url": "https://ctf.cellebrite.com/login",
   "source_link": "https://ctf.cellebrite.com/login",
-  "start": null,
-  "end": null,
   "level": "dfir",
   "source": "Verified"
  },
@@ -365,7 +385,8 @@
   "status": "always_on",
   "when_note": "Always open, with new labs added regularly",
   "where": "Online",
-  "cost": "Free tier + paid",
+  "cost": "freemium",
+  "cost_note": "Free tier + paid",
   "tags": [
    "Blue team",
    "DFIR",
@@ -374,8 +395,6 @@
   ],
   "url": "https://cyberdefenders.org/blue-team-labs/",
   "source_link": "https://cyberdefenders.org/blue-team-labs/",
-  "start": null,
-  "end": null,
   "level": "dfir",
   "source": "Verified"
  },
@@ -385,7 +404,8 @@
   "status": "always_on",
   "when_note": "Always open",
   "where": "Online",
-  "cost": "Free tier + paid",
+  "cost": "freemium",
+  "cost_note": "Free tier + paid",
   "tags": [
    "Blue team",
    "DFIR",
@@ -393,8 +413,6 @@
   ],
   "url": "https://blueteamlabs.online/",
   "source_link": "https://blueteamlabs.online/",
-  "start": null,
-  "end": null,
   "level": "dfir",
   "source": "Verified"
  },
@@ -404,7 +422,7 @@
   "status": "always_on",
   "when_note": "Always open",
   "where": "Online",
-  "cost": "Paid",
+  "cost": "paid",
   "tags": [
    "DFIR",
    "APT",
@@ -412,8 +430,6 @@
   ],
   "url": "https://www.xintra.org/labs/",
   "source_link": "https://www.xintra.org/labs/",
-  "start": null,
-  "end": null,
   "level": "dfir",
   "source": "Verified"
  },
@@ -423,15 +439,14 @@
   "status": "always_on",
   "when_note": "Always open (defensive / DFIR scenarios)",
   "where": "Online",
-  "cost": "Free tier + paid",
+  "cost": "freemium",
+  "cost_note": "Free tier + paid",
   "tags": [
    "DFIR",
    "Blue team"
   ],
   "url": "https://app.hackthebox.com/sherlocks",
   "source_link": "https://www.hackthebox.com/",
-  "start": null,
-  "end": null,
   "level": "dfir",
   "source": "Verified"
  },
@@ -441,15 +456,14 @@
   "status": "always_on",
   "when_note": "Always open (SOC simulator & challenges)",
   "where": "Online",
-  "cost": "Free tier + paid",
+  "cost": "freemium",
+  "cost_note": "Free tier + paid",
   "tags": [
    "SOC",
    "Blue team"
   ],
   "url": "https://letsdefend.io/",
   "source_link": "https://letsdefend.io/",
-  "start": null,
-  "end": null,
   "level": "dfir",
   "source": "Verified"
  }
