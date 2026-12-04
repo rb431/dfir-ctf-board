@@ -9,6 +9,7 @@ Only dependency: PyYAML (pip install pyyaml). Output: public/ (static, deploy as
 """
 import argparse, datetime as dt, html, json, re, sys, time, urllib.parse, urllib.request, concurrent.futures as cf, xml.etree.ElementTree as ET
 from pathlib import Path
+import shutil
 import yaml
 
 ROOT = Path(__file__).resolve().parent
@@ -245,15 +246,22 @@ def page(title, active, body, desc, path):
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{esc(canon)}">
+<meta name="theme-color" content="#0B1520">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{esc(canon)}"><meta property="og:type" content="website"><meta property="og:site_name" content="{esc(c["site_name"])}">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="{esc(c["base_url"].rstrip("/") + "/assets/og-image.png")}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{esc(c["base_url"].rstrip("/") + "/assets/og-image.png")}">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="assets/favicon-16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" sizes="180x180">
 <link rel="stylesheet" href="style.css">
 <script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
 <script data-goatcounter="https://dfirctfboard.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head><body>
 <header class="top"><div class="wrap">
-  <a class="logo" href="index.html"><span class="mark">SV</span><span><b>{esc(c["brand"])}</b> <span class="sub">CTF Board</span></span></a>
+  <a class="logo" href="index.html"><img class="logo-mark" src="assets/logo-icon.svg" alt="" width="33" height="46"><span class="logo-type"><span class="name"><span class="w1">Security</span> <span class="w2">Volition</span></span><span class="sub">CTF Board</span></span></a>
   <nav>{nav}<a class="cta" href="#newsletter">Subscribe</a></nav>
 </div></header>
 <main class="wrap">{body}</main>
@@ -271,7 +279,7 @@ def build(offline=False):
     n_dfir = sum(1 for e in dated if e.get("level") == "dfir")
     filt = '''<div class="filters" role="group" aria-label="Filter"><button data-f="all" class="on">All</button><button data-f="dfir">DFIR-focused</button><button data-f="forensics">Has forensics category</button></div>
 <script>document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('#dated .card').forEach(c=>c.hidden=!(b.dataset.f==='all'||c.dataset.level===b.dataset.f));});</script>'''
-    hero = f'''<section class="hero"><h1>DFIR &amp; blue-team CTFs, in one place.</h1><p>{esc(CFG["tagline"])}</p>
+    hero = f'''<section class="hero has-grid"><h1>DFIR &amp; blue-team CTFs, in one place.</h1><p>{esc(CFG["tagline"])}</p>
 <p class="stats"><b>{len(dated)}</b> dated events in the next {CFG["window_days"]} days · <b>{n_dfir}</b> DFIR-focused · <b>{len(arch)}</b> archived challenges</p></section>'''
     posts = fetch_blog_posts(3)
     body = hero + train_box() + blog_box(posts) + SPONSOR + f'''<h2 id="dated">Upcoming — confirmed dates</h2>
@@ -283,7 +291,7 @@ def build(offline=False):
 {newsletter()}{ABOUT}'''
     OUT.mkdir(exist_ok=True)
     (OUT / "index.html").write_text(page(f'{CFG["site_name"]} — Upcoming DFIR & forensics CTFs', "up", body, CFG["tagline"], ""))
-    abody = f'''<section class="hero small"><h1>Challenge archive</h1><p>{len(arch)} past DFIR challenges with their evidence files and community write-ups, where public.</p></section>
+    abody = f'''<section class="hero small has-grid"><h1>Challenge archive</h1><p>{len(arch)} past DFIR challenges with their evidence files and community write-ups, where public.</p></section>
 <input class="search" id="q" type="search" placeholder="Filter: memory, iOS, pcap, Magnet…" aria-label="Filter archive">
 <div class="list" id="arch">{"".join(archive_card(a) for a in arch)}</div>
 <script>document.getElementById('q').oninput=e=>{{const v=e.target.value.toLowerCase();document.querySelectorAll('#arch .arc').forEach(a=>a.hidden=!a.dataset.text.includes(v));}};</script>
@@ -292,6 +300,12 @@ def build(offline=False):
     (OUT / "about.html").write_text(page(f'About — {CFG["site_name"]}', "about", ABOUT + DISCLOSURE + SPONSOR + newsletter(True), "About the Security Volition CTF Board.", "about.html"))
     (OUT / "CNAME").write_text(CFG.get("custom_domain", "ctf.securityvolition.com") + "\n")
     (OUT / "style.css").write_text((ROOT / "templates" / "style.css").read_text())
+    assets_src, assets_dst = ROOT / "assets", OUT / "assets"
+    if assets_src.is_dir():
+        assets_dst.mkdir(exist_ok=True)
+        for item in assets_src.iterdir():
+            if item.is_file():
+                shutil.copy2(item, assets_dst / item.name)
     (OUT / "events.json").write_text(json.dumps([{k: (v.isoformat() if isinstance(v, dt.datetime) else v) for k, v in e.items()} for e in dated + tba + always], indent=1, default=str))
     print(f"Built: {len(dated)} dated ({n_dfir} DFIR-focused, {len(dated)-n_dfir} forensics-category), {len(tba)} TBA, {len(always)} always-on, {len(arch)} archive")
     return dated, tba, always, arch

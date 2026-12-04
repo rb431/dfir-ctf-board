@@ -1,27 +1,9 @@
 [
  {
-  "title": "SANS DFIR NetWars \u2014 Paris",
-  "organizer": "SANS Institute",
-  "start": "2026-11-19T00:00:00+00:00",
-  "end": "2026-11-20T23:59:00+00:00",
-  "status": "dated",
-  "where": "Paris, FR (in person only)",
-  "cost": "Free with a 4\u20136 day SANS course; paid standalone registration",
-  "tags": [
-   "DFIR",
-   "Threat hunting",
-   "Malware"
-  ],
-  "url": "https://www.sans.org/cyber-ranges/upcoming-netwars-tournament",
-  "source_link": "https://www.sans.org/cyber-security-training-events/paris-november-2026",
-  "level": "dfir",
-  "source": "Verified"
- },
- {
-  "title": "EyesOpenCTF 7th edition",
-  "organizer": "EyesOpen_Security",
-  "start": "2026-11-20T10:00:00+00:00",
-  "end": "2026-11-22T10:00:00+00:00",
+  "title": "TUCTF 2026",
+  "organizer": "ascii overflow",
+  "start": "2026-12-04T10:00:00+00:00",
+  "end": "2026-12-06T18:00:00+00:00",
   "status": "dated",
   "level": "forensics",
   "tags": [
@@ -30,8 +12,8 @@
   ],
   "where": "Online",
   "cost": "Restrictions: Open",
-  "url": "https://eyesopensecurity.com/ctf-briefing.html",
-  "ctftime": "https://ctftime.org/event/3419/",
+  "url": "https://tuctf.com/",
+  "ctftime": "https://ctftime.org/event/3518/",
   "weight": 0.0,
   "source": "CTFtime",
   "matched": [
@@ -39,10 +21,10 @@
   ]
  },
  {
-  "title": "WolvCTF 2026",
-  "organizer": "w01verines",
-  "start": "2026-11-20T23:00:00+00:00",
-  "end": "2026-11-22T23:00:00+00:00",
+  "title": "Human vs Machine 01",
+  "organizer": "Little Hot Peppers",
+  "start": "2026-12-05T18:00:00+00:00",
+  "end": "2026-12-07T06:00:00+00:00",
   "status": "dated",
   "level": "forensics",
   "tags": [
@@ -51,158 +33,8 @@
   ],
   "where": "Online",
   "cost": "Restrictions: Open",
-  "url": "https://wolvctf.io/",
-  "ctftime": "https://ctftime.org/event/3049/",
-  "weight": 0.0,
-  "source": "CTFtime",
-  "matched": [
-   "forensic"
-  ]
- },
- {
-  "title": "Seize da Flaq",
-  "organizer": "Seize da Flaq",
-  "start": "2026-11-21T06:30:00+00:00",
-  "end": "2026-11-22T02:30:00+00:00",
-  "status": "dated",
-  "level": "forensics",
-  "tags": [
-   "Forensics category",
-   "Jeopardy",
-   "Onsite"
-  ],
-  "where": "Onsite: Mathura, Uttar Pradesh, India",
-  "cost": "Restrictions: Casual",
-  "url": "https://seizedaflaq.cyberonites.com/",
-  "ctftime": "https://ctftime.org/event/3408/",
-  "weight": 0,
-  "source": "CTFtime",
-  "matched": [
-   "forensic"
-  ]
- },
- {
-  "title": "Crate-CTF 2026",
-  "organizer": "Crate-CTF",
-  "start": "2026-11-21T13:00:00+00:00",
-  "end": "2026-11-21T21:00:00+00:00",
-  "status": "dated",
-  "level": "forensics",
-  "tags": [
-   "Forensics category",
-   "Jeopardy"
-  ],
-  "where": "Online",
-  "cost": "Restrictions: Open",
-  "url": "https://foi.se/cratectf",
-  "ctftime": "https://ctftime.org/event/3336/",
-  "weight": 37.0,
-  "source": "CTFtime",
-  "matched": [
-   "forensic"
-  ]
- },
- {
-  "title": "RedReaper CTF",
-  "organizer": "RedReaper",
-  "start": "2026-11-27T11:00:00+00:00",
-  "end": "2026-11-27T19:00:00+00:00",
-  "status": "dated",
-  "level": "forensics",
-  "tags": [
-   "Forensics category",
-   "Jeopardy"
-  ],
-  "where": "Online",
-  "cost": "Restrictions: Open",
-  "url": "https://qualification.redx.site/",
-  "ctftime": "https://ctftime.org/event/3502/",
-  "weight": 0.0,
-  "source": "CTFtime",
-  "matched": [
-   "forensic"
-  ]
- },
- {
-  "title": "L3m0n CTF 2026 (Quals)",
-  "organizer": "L3m0n CTF",
-  "start": "2026-11-28T04:30:00+00:00",
-  "end": "2026-11-28T16:30:00+00:00",
-  "status": "dated",
-  "level": "forensics",
-  "tags": [
-   "Forensics category",
-   "Jeopardy"
-  ],
-  "where": "Online",
-  "cost": "Restrictions: Open",
-  "url": "https://l3m0nctf.xyz/",
-  "ctftime": "https://ctftime.org/event/3485/",
-  "weight": 0.0,
-  "source": "CTFtime",
-  "matched": [
-   "forensic"
-  ]
- },
- {
-  "title": "CyberNSK2027-Qualifier",
-  "organizer": "siberiansecurityleague",
-  "start": "2026-11-28T09:00:00+00:00",
-  "end": "2026-11-28T21:00:00+00:00",
-  "status": "dated",
-  "level": "forensics",
-  "tags": [
-   "Forensics category",
-   "Jeopardy"
-  ],
-  "where": "Online",
-  "cost": "Restrictions: Academic",
-  "url": "https://quals.sslctf.ru/",
-  "ctftime": "https://ctftime.org/event/3489/",
-  "weight": 0,
-  "source": "CTFtime",
-  "matched": [
-   "forensic"
-  ]
- },
- {
-  "title": "Black Hat India 2026 Official CTF",
-  "organizer": "CTF7",
-  "start": "2026-11-28T14:00:00+00:00",
-  "end": "2026-11-29T14:00:00+00:00",
-  "status": "dated",
-  "level": "dfir",
-  "tags": [
-   "DFIR focus",
-   "Jeopardy"
-  ],
-  "where": "Online",
-  "cost": "Restrictions: Open",
-  "url": "https://ctf.blackhat-india.com/",
-  "ctftime": "https://ctftime.org/event/3510/",
-  "weight": 0.0,
-  "source": "CTFtime",
-  "matched": [
-   "dfir",
-   "steganography"
-  ]
- },
- {
-  "title": "BlackHat MEA CTF Final 2026",
-  "organizer": "SAFCSP",
-  "start": "2026-12-01T15:14:59+00:00",
-  "end": "2026-12-03T15:14:59+00:00",
-  "status": "dated",
-  "level": "forensics",
-  "tags": [
-   "Forensics category",
-   "Jeopardy",
-   "Onsite"
-  ],
-  "where": "Onsite: Riyadh, Saudi Arabia",
-  "cost": "Restrictions: Prequalified",
-  "url": "https://blackhatmea.com/capture-the-flag",
-  "ctftime": "https://ctftime.org/event/3386/",
+  "url": "https://ctf.openpandora.tech/",
+  "ctftime": "https://ctftime.org/event/3519/",
   "weight": 0.0,
   "source": "CTFtime",
   "matched": [
@@ -249,6 +81,27 @@
   "source": "Verified"
  },
  {
+  "title": "Cyber Ninja CTF 2026 - BLACKOUT",
+  "organizer": "OteriHack",
+  "start": "2026-12-19T09:00:00+00:00",
+  "end": "2026-12-20T09:00:00+00:00",
+  "status": "dated",
+  "level": "dfir",
+  "tags": [
+   "DFIR focus",
+   "Jeopardy"
+  ],
+  "where": "Online",
+  "cost": "Restrictions: Individual",
+  "url": "https://www.cyber-ninja-ctf.fr/",
+  "ctftime": "https://ctftime.org/event/3490/",
+  "weight": 0,
+  "source": "CTFtime",
+  "matched": [
+   "dfir"
+  ]
+ },
+ {
   "title": "BackdoorCTF 2026",
   "organizer": "InfoSecIITR",
   "start": "2026-12-19T12:00:00+00:00",
@@ -270,27 +123,23 @@
   ]
  },
  {
-  "title": "THE FINAL EXPLOIT CTF 2026\u2014QUALIFIERS",
-  "organizer": "OxV01D",
-  "start": "2026-12-29T12:00:00+00:00",
-  "end": "2026-12-31T12:00:00+00:00",
+  "title": "idktheCTF 2026",
+  "organizer": "idktheflag",
+  "start": "2026-12-26T01:00:00+00:00",
+  "end": "2026-12-28T04:59:59+00:00",
   "status": "dated",
-  "level": "dfir",
+  "level": "forensics",
   "tags": [
-   "DFIR focus",
+   "Forensics category",
    "Jeopardy"
   ],
   "where": "Online",
   "cost": "Restrictions: Open",
-  "url": "https://0xv01d-ctf.xyz/",
-  "ctftime": "https://ctftime.org/event/3511/",
+  "url": "http://ctf.idktheflag.sh/",
+  "ctftime": "https://ctftime.org/event/3429/",
   "weight": 0.0,
   "source": "CTFtime",
   "matched": [
-   "dfir",
-   "incident response",
-   "malware analysis",
-   "threat hunt",
    "forensic"
   ]
  },
@@ -371,6 +220,27 @@
   "url": "https://ctf.jerseyctf.com/",
   "ctftime": "https://ctftime.org/event/3458/",
   "weight": 47.14,
+  "source": "CTFtime",
+  "matched": [
+   "forensic"
+  ]
+ },
+ {
+  "title": "Undutmaning 2027",
+  "organizer": "Undutmaning",
+  "start": "2027-03-20T11:00:00+00:00",
+  "end": "2027-03-20T19:00:00+00:00",
+  "status": "dated",
+  "level": "forensics",
+  "tags": [
+   "Forensics category",
+   "Jeopardy"
+  ],
+  "where": "Online",
+  "cost": "Restrictions: Open",
+  "url": "https://undutmaning.se/",
+  "ctftime": "https://ctftime.org/event/3481/",
+  "weight": 44.75,
   "source": "CTFtime",
   "matched": [
    "forensic"

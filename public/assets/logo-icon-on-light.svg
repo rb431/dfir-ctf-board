@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="138" viewBox="0 -16 100 138" fill="none" role="img" aria-label="Security Volition logo">
+<defs>
+
+    <clipPath id="shAc"><path d="M 50.00,5.00 L 90.50,18.60 C 94.20,22.00 94.20,22.00 94.20,27.00 L 94.20,62.00 C 94.20,90.00 70.00,108.00 50.00,116.50 C 30.00,108.00 5.80,90.00 5.80,62.00 L 5.80,27.00 C 5.80,22.00 5.80,22.00 9.50,18.60 Z"/></clipPath>
+    <mask id="cutA" maskUnits="userSpaceOnUse" x="0" y="-16" width="100" height="138">
+      <path d="M 50.00,5.00 L 90.50,18.60 C 94.20,22.00 94.20,22.00 94.20,27.00 L 94.20,62.00 C 94.20,90.00 70.00,108.00 50.00,116.50 C 30.00,108.00 5.80,90.00 5.80,62.00 L 5.80,27.00 C 5.80,22.00 5.80,22.00 9.50,18.60 Z" fill="white"/>
+      <path d="M 44.80,22.00 L 45.30,86.00 L 50.00,110.40 L 54.70,86.00 L 55.20,22.00 Z" fill="black"/><rect x="46.7" y="-3.4" width="6.6" height="24.8" fill="black"/><path d="M 36.00,19.00 L 64.00,19.00 L 67.40,21.15 L 67.40,22.65 L 64.00,24.80 L 36.00,24.80 L 32.60,22.65 L 32.60,21.15 Z" fill="black"/><circle cx="50.0" cy="-3.4" r="6.7" fill="black"/>
+    </mask>
+    <mask id="swordA" maskUnits="userSpaceOnUse" x="0" y="-16" width="100" height="138">
+      <rect x="0" y="-16" width="100" height="138" fill="black"/>
+      <path d="M 44.80,22.00 L 45.30,86.00 L 50.00,110.40 L 54.70,86.00 L 55.20,22.00 Z" fill="white"/><rect x="46.7" y="-3.4" width="6.6" height="24.8" fill="white"/><path d="M 36.00,19.00 L 64.00,19.00 L 67.40,21.15 L 67.40,22.65 L 64.00,24.80 L 36.00,24.80 L 32.60,22.65 L 32.60,21.15 Z" fill="white"/><circle cx="50.0" cy="-3.4" r="6.7" fill="white"/>
+    </mask>
+    <mask id="aboveA" maskUnits="userSpaceOnUse" x="0" y="-16" width="100" height="138">
+      <rect x="0" y="-16" width="100" height="138" fill="white"/>
+      <path d="M 50.00,5.00 L 90.50,18.60 C 94.20,22.00 94.20,22.00 94.20,27.00 L 94.20,62.00 C 94.20,90.00 70.00,108.00 50.00,116.50 C 30.00,108.00 5.80,90.00 5.80,62.00 L 5.80,27.00 C 5.80,22.00 5.80,22.00 9.50,18.60 Z" fill="black"/>
+    </mask>
+    <linearGradient id="navyAc" x1="0" y1="8" x2="0" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#12385C"/>
+      <stop offset="1" stop-color="#0C2C4A"/>
+    </linearGradient>
+    <linearGradient id="redAc" x1="0" y1="8" x2="0" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C8102E"/>
+      <stop offset="1" stop-color="#A50D25"/>
+    </linearGradient>
+    
+</defs>
+
+    <g mask="url(#cutA)">
+      <rect x="0" y="-16" width="50" height="138" fill="url(#navyAc)"/>
+      <rect x="50" y="-16" width="50" height="138" fill="url(#redAc)"/>
+    </g>
+    
+    <g mask="url(#swordA)">
+      <g mask="url(#aboveA)">
+        <rect x="0" y="-16" width="50" height="138" fill="url(#navyAc)"/>
+        <rect x="50" y="-16" width="50" height="138" fill="url(#redAc)"/>
+      </g>
+    </g>
+    
+</svg>
