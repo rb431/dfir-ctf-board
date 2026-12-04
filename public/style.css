@@ -45,6 +45,8 @@ nav .cta{background:var(--red);color:var(--cta-fg);font-weight:600}nav .cta:hove
 h2{margin:40px 0 8px;font-size:1.28rem;letter-spacing:-.02em}.note{color:var(--mute);font-size:.88rem;margin:0 0 14px}
 .list{display:grid;gap:10px}
 .card,.arc{display:flex;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+/* Author display:flex otherwise wins over the UA [hidden] rule, so filters appear to do nothing. */
+.card[hidden],.arc[hidden]{display:none!important}
 .card.dfir{border-left:3px solid var(--dfir)}.card.forensics{border-left:3px solid var(--for)}
 .cal{flex:0 0 54px;height:58px;border-radius:9px;background:#0D1520;border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center}
 .cal b{font-size:.72rem;text-transform:uppercase;color:var(--acc2);letter-spacing:.06em}.cal span{font-size:1.35rem;font-weight:700}
@@ -61,8 +63,15 @@ h2{margin:40px 0 8px;font-size:1.28rem;letter-spacing:-.02em}.note{color:var(--m
 .badge.cost.paid{background:#2A2310;color:#E0B15A;border-color:#5A4A1C}
 .filters{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
 .filter-group{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
-.filter-group + .filter-group{padding-left:12px;border-left:1px solid var(--line)}
+.filter-group + .filter-group,
+.filter-group + .filter-legend,
+.filter-legend + .filter-group{padding-left:12px;border-left:1px solid var(--line)}
 .filter-label{font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.filter-legend{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0;color:var(--mute);font-size:.75rem;line-height:1.2}
+.legend-item{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.legend-swatch{width:3px;height:14px;border-radius:1px;flex:0 0 auto}
+.legend-swatch.dfir{background:var(--dfir)}
+.legend-swatch.forensics{background:var(--for)}
 .filters button{background:var(--panel);color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font:inherit;font-size:.85rem;cursor:pointer}
 .filters button.on{color:var(--cta-fg);background:var(--red);border-color:var(--red)}
 .filters button:focus-visible{outline:2px solid var(--link);outline-offset:2px}
@@ -85,7 +94,9 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0;color:var
 @media (max-width:560px){
   .wrap{padding:0 14px}
   .card,.arc{padding:12px;gap:10px}.cal,.yr{flex-basis:46px}.hero{padding-top:28px}
-  .filter-group + .filter-group{padding-left:0;border-left:0}
+  .filter-group + .filter-group,
+  .filter-group + .filter-legend,
+  .filter-legend + .filter-group{padding-left:0;border-left:0}
   .filters{gap:8px}
   .logo{gap:8px}.logo-mark{height:36px}.logo-type .name{font-size:.88rem;white-space:nowrap}
   .logo-type .sub{font-size:.62rem;letter-spacing:.06em;margin-top:2px}

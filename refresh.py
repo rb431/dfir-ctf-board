@@ -7,7 +7,7 @@
 
 Only dependency: PyYAML (pip install pyyaml). Output: public/ (static, deploy as-is).
 """
-import argparse, datetime as dt, html, json, re, sys, time, urllib.parse, urllib.request, concurrent.futures as cf, xml.etree.ElementTree as ET
+import argparse, datetime as dt, hashlib, html, json, re, sys, time, urllib.parse, urllib.request, concurrent.futures as cf, xml.etree.ElementTree as ET
 from pathlib import Path
 import shutil
 import yaml
@@ -17,6 +17,14 @@ DATA, OUT = ROOT / "data", ROOT / "public"
 UA = "Mozilla/5.0 (compatible; SecurityVolitionCTFBoard/0.1; +https://ctf.securityvolition.com)"
 CFG = yaml.safe_load((ROOT / "config.yaml").read_text())
 esc = lambda s: html.escape(str(s or ""), quote=True)
+
+def cachebust(rel):
+    """Append ?v=<sha256 prefix> so GitHub Pages' 10-minute CDN cache cannot serve a stale asset."""
+    src = (ROOT / "templates" / "style.css") if rel == "style.css" else (ROOT / rel)
+    if not src.is_file():
+        return rel
+    digest = hashlib.sha256(src.read_bytes()).hexdigest()[:10]
+    return f"{rel}?v={digest}"
 AFF = CFG.get("affiliates", {})
 AFF_ATTRS = 'rel="sponsored noopener" target="_blank"'
 
@@ -334,19 +342,19 @@ def page(title, active, body, desc, path):
 <meta name="theme-color" content="#0B1520">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{esc(canon)}"><meta property="og:type" content="website"><meta property="og:site_name" content="{esc(c["site_name"])}">
-<meta property="og:image" content="{esc(c["base_url"].rstrip("/") + "/assets/og-image.png")}">
+<meta property="og:image" content="{esc(c["base_url"].rstrip("/") + "/" + cachebust("assets/og-image.png"))}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="{esc(c["base_url"].rstrip("/") + "/assets/og-image.png")}">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
-<link rel="icon" href="assets/favicon-16.png" type="image/png" sizes="16x16">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" sizes="180x180">
-<link rel="stylesheet" href="style.css">
+<meta name="twitter:image" content="{esc(c["base_url"].rstrip("/") + "/" + cachebust("assets/og-image.png"))}">
+<link rel="icon" href="{esc(cachebust("assets/favicon.svg"))}" type="image/svg+xml">
+<link rel="icon" href="{esc(cachebust("assets/favicon-32.png"))}" type="image/png" sizes="32x32">
+<link rel="icon" href="{esc(cachebust("assets/favicon-16.png"))}" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="{esc(cachebust("assets/apple-touch-icon.png"))}" sizes="180x180">
+<link rel="stylesheet" href="{esc(cachebust("style.css"))}">
 <script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
 <script data-goatcounter="https://dfirctfboard.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head><body>
 <header class="top"><div class="wrap">
-  <a class="logo" href="index.html"><img class="logo-mark" src="assets/logo-icon.svg" alt="" width="33" height="46"><span class="logo-type"><span class="name"><span class="w1">Security</span> <span class="w2">Volition</span></span><span class="sub">CTF Board</span></span></a>
+  <a class="logo" href="index.html"><img class="logo-mark" src="{esc(cachebust("assets/logo-icon.svg"))}" alt="" width="33" height="46"><span class="logo-type"><span class="name"><span class="w1">Security</span> <span class="w2">Volition</span></span><span class="sub">CTF Board</span></span></a>
   <nav>{nav}<a class="cta" href="#newsletter">Subscribe</a></nav>
 </div></header>
 <main class="wrap">{body}</main>
@@ -362,7 +370,7 @@ def build(offline=False):
     tba = [e for e in cur if e["status"] == "tba"]; always = [e for e in cur if e["status"] == "always_on"]
     arch = sorted(yaml.safe_load((DATA / "archive.yaml").read_text()), key=lambda a: -a["year"])
     n_dfir = sum(1 for e in dated if e.get("level") == "dfir")
-    filt = '<div class="filters" aria-label="Filters">\n  <div class="filter-group" role="group" aria-label="Focus">\n    <span class="filter-label">Focus</span>\n    <button type="button" data-f="all" class="on" aria-pressed="true">All</button>\n    <button type="button" data-f="dfir" aria-pressed="false">DFIR-focused</button>\n    <button type="button" data-f="forensics" aria-pressed="false">Has forensics category</button>\n  </div>\n  <div class="filter-group" role="group" aria-label="Cost">\n    <span class="filter-label">Cost</span>\n    <button type="button" data-cost="all" class="on" aria-pressed="true">All</button>\n    <button type="button" data-cost="free" aria-pressed="false">Free</button>\n    <button type="button" data-cost="freemium" aria-pressed="false">Free tier</button>\n    <button type="button" data-cost="paid" aria-pressed="false">Paid</button>\n  </div>\n</div>\n<script>\n(function(){\n  const root=document.querySelector(".filters");\n  if(!root) return;\n  const sel=(key,attr)=>{const b=root.querySelector("["+attr+\'][aria-pressed="true"]\');return b?b.dataset[key]:"all"};\n  const apply=()=>{\n    const focus=sel("f","data-f"), cost=sel("cost","data-cost");\n    document.querySelectorAll("main .list .card").forEach(c=>{\n      c.hidden=!( (focus==="all"||c.dataset.level===focus) && (cost==="all"||c.dataset.cost===cost) );\n    });\n  };\n  root.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{\n    const group=b.closest("[role=group]");\n    group.querySelectorAll("button").forEach(x=>{\n      const on=x===b;\n      x.classList.toggle("on",on);\n      x.setAttribute("aria-pressed",on?"true":"false");\n    });\n    apply();\n  }));\n})();\n</script>'
+    filt = '<div class="filters" aria-label="Filters">\n  <div class="filter-group" role="group" aria-label="Focus">\n    <span class="filter-label">Focus</span>\n    <button type="button" data-f="all" class="on" aria-pressed="true">All</button>\n    <button type="button" data-f="dfir" aria-pressed="false">DFIR-focused</button>\n    <button type="button" data-f="forensics" aria-pressed="false">Has forensics category</button>\n  </div>\n  <div class="filter-legend" aria-label="Card border colors">\n    <span class="legend-item"><span class="legend-swatch dfir" aria-hidden="true"></span>DFIR / IR</span>\n    <span class="legend-item"><span class="legend-swatch forensics" aria-hidden="true"></span>Forensics</span>\n  </div>\n  <div class="filter-group" role="group" aria-label="Cost">\n    <span class="filter-label">Cost</span>\n    <button type="button" data-cost="all" class="on" aria-pressed="true">All</button>\n    <button type="button" data-cost="free" aria-pressed="false">Free</button>\n    <button type="button" data-cost="freemium" aria-pressed="false">Free tier</button>\n    <button type="button" data-cost="paid" aria-pressed="false">Paid</button>\n  </div>\n</div>\n<script>\n(function(){\n  const root=document.querySelector(".filters");\n  if(!root) return;\n  const sel=(key,attr)=>{const b=root.querySelector("["+attr+\'][aria-pressed="true"]\');return b?b.dataset[key]:"all"};\n  const apply=()=>{\n    const focus=sel("f","data-f"), cost=sel("cost","data-cost");\n    document.querySelectorAll("main .list .card").forEach(c=>{\n      c.hidden=!( (focus==="all"||c.dataset.level===focus) && (cost==="all"||c.dataset.cost===cost) );\n    });\n  };\n  root.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{\n    const group=b.closest("[role=group]");\n    group.querySelectorAll("button").forEach(x=>{\n      const on=x===b;\n      x.classList.toggle("on",on);\n      x.setAttribute("aria-pressed",on?"true":"false");\n    });\n    apply();\n  }));\n})();\n</script>'
     hero = f'''<section class="hero has-grid"><h1>DFIR &amp; blue-team CTFs, in one place.</h1><p>{esc(CFG["tagline"])}</p>
 <p class="stats"><b>{len(dated)}</b> dated events in the next {CFG["window_days"]} days · <b>{n_dfir}</b> DFIR-focused · <b>{len(arch)}</b> archived challenges</p></section>'''
     posts = fetch_blog_posts(3)
