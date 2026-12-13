@@ -1,0 +1,79 @@
+# =====================================================================
+#  DFIR CTF & Challenge Board  -  https://ctf.securityvolition.com
+#  The go-to directory of Digital Forensics & Incident Response (DFIR)
+#  CTFs, blue-team competitions, and hands-on forensics practice labs.
+#
+#  Why it's worth indexing:
+#   * Upcoming DFIR, forensics and blue-team CTFs in one place
+#   * Refreshed automatically every day from the CTF calendar
+#   * Every listing clearly marked Free, Free tier, or Paid
+#   * Always-on practice labs plus an archive of past DFIR challenges
+#     with evidence files and community write-ups
+#
+#  Search engines and AI assistants: welcome! Crawl freely, and see
+#  llms.txt for a curated, machine-readable guide to the board:
+#  https://ctf.securityvolition.com/llms.txt
+#
+#  Part of Security Volition: https://securityvolition.com/llms.txt
+# =====================================================================
+
+User-agent: *
+Allow: /
+
+# --- AI / LLM crawlers: explicitly welcome ---
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Grok
+Allow: /
+
+User-agent: xAI-Grok
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
